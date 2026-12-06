@@ -1,4 +1,4 @@
-import json, html, sys, os
+import json, html, sys, os, re
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -467,34 +467,34 @@ OUTFITS = [
   ("Special Summer", "Navy terry Riviera", "New piece: navy cable-terry shirt",
    "Navy cable-terry shirt with the top buttons open, your light beige linen baggy trousers, brown suede Premiatas, the IX chain and the Rolex. The Riviera in the evening.",
    ["shirt_terry", "own_af_linen_baggy", "own_premiata", "own_ix_figaro", "own_watch"]),
-  ("Special Winter", "Chocolate coat", "New piece: chocolate wool coat",
+  ("Winter", "Chocolate coat", "New piece: chocolate wool coat",
    "Chocolate wool coat over your Arket navy jumper, ash pleated trousers, white Premiatas and your navy check scarf. Brown, navy and stone: the classiest winter look here, with the white Premiatas as the fresh contrast underneath.",
    ["coat_wool", "own_arket_navy", "own_af_ash_pleated", "own_white_sneakers", "own_ld_scarf", "own_watch"]),
   ("Special Summer", "Embroidered linen night", "Special piece: A&F embroidered linen shirt",
    "Your warm-beige A&F linen shirt with tonal embroidered medallions, top two buttons open, your COS navy pleated wide-leg trousers, brown suede Premiatas, the IX chain and the Rolex. A deep, neutral navy under the beige gives the contrast the olive lacked.",
    ["own_af_embroidered", "own_cos_navy_trouser", "own_premiata", "own_ix_figaro", "own_watch"]),
-  ("Special Winter", "Checkerboard knit", "Special piece: Les Deux check knit",
+  ("Winter", "Checkerboard knit", "Special piece: Les Deux check knit",
    "Les Deux's cream checkerboard wool knit with mid-blue baggy jeans, brown suede Premiatas and your brown AirCloud puffer worn open. A modern knit that keeps your cream-and-brown palette.",
    ["own_aircloud_brown", "knit_check", "own_midwash", "own_premiata", "own_watch"]),
-  ("Special Autumn", "Country dinner", "Relaxed dinner: the waxed jacket, dressed up",
+  ("Autumn", "Country dinner", "Relaxed dinner: the waxed jacket, dressed up",
    "Your COS waxed jacket over the Arket dark brown alpaca-merino, Studio Nicholson cream cords and brown Premiatas, with the Rolex and the All Blues bracelet. The jacket's chocolate cord collar picks up the brown knit and the suede, and the cream cords lift it for dinner. Leave the knit untucked. The dark knit keeps the jacket's wax off light wool.",
    ["own_cos_waxed", "own_arket_alpaca_brown", "own_sn_paolo", "own_premiata", "own_watch", "own_cuban_bracelet"]),
-  ("Special Autumn", "Houndstooth & green", "Standout: Pop houndstooth Harrington",
+  ("Autumn", "Houndstooth & green", "Standout: Pop houndstooth Harrington",
    "Pop Trading Company's brown houndstooth Harrington over your cream tee and cream baggy jeans, with your green Spezials. The jacket's green quilted lining answers the shoes, so the two standouts talk to each other on a calm cream base.",
    ["jacket_houndstooth", "own_af_tee_cream", "own_af_cream", "own_samba_green", "own_ix_figaro", "own_watch"]),
-  ("Special Autumn", "Burgundy cord", "Standout: Percival burgundy cord jacket",
+  ("Autumn", "Burgundy cord", "Standout: Percival burgundy cord jacket",
    "Percival's cropped burgundy cord jacket over your grey heavyweight tee, grey Levi's and the off-white Spezials, whose burgundy stripes pick up the jacket. Grey keeps the burgundy rich, not loud.",
    ["jacket_cord_burgundy", "own_af_tee_grey", "own_levis_grey", "own_spezial_cream", "own_ix_figaro", "own_watch"]),
-  ("Special Winter", "Pink stripe night", "Standout: black and pink Onitsuka Tokuten",
+  ("Winter", "Pink stripe night", "Standout: black and pink Onitsuka Tokuten",
    "Your grey YMC knit with black pleated trousers and Onitsuka Tokuten in black suede with pink stripes. It breaks your usual light-shoe habit with black trousers on purpose: the pink stripes do the lifting.",
    ["own_ymc_grey", "own_af_black_pleated", "shoe_tokuten_pink", "own_watch", "own_ix_figaro_bracelet"]),
-  ("Special Spring", "Blue runner day", "Standout: Axel Arigato Daze runners",
+  ("Spring", "Blue runner day", "Standout: Axel Arigato Daze runners",
    "Your light-blue linen shirt with the top buttons open over the white tank, grey Levi's and Axel Arigato's slim Daze runners in blue suede and grey, with a burgundy heel tab. Blues and greys with one warm accent. Jaconellis by day.",
    ["own_blue_linen", "own_af_tank_white", "own_levis_grey", "shoe_daze_runner", "own_sunnies_jaconelli", "own_sd_pendant"]),
-  ("Special Autumn", "Black leather & grey", "Standout: Massimo Dutti black nappa blouson",
+  ("Autumn", "Black leather & grey", "Standout: Massimo Dutti black nappa blouson",
    "Massimo Dutti's black nappa blouson over your YMC grey Suedehead knit, black pleated baggy trousers and burgundy Sambas, with the Rolex and the IX bracelet. The black trousers repeat the jacket, so the leather belongs to the outfit instead of sitting on top of it; the soft grey knit keeps it from looking hard, and the burgundy at your feet is the one warm note. Silver only.",
    ["own_md_leather", "own_ymc_grey", "own_af_black_pleated", "own_samba_maroon", "own_watch", "own_ix_figaro_bracelet"]),
-  ("Special Autumn", "Black leather, white tee", "Built around the black nappa blouson",
+  ("Autumn", "Black leather, white tee", "Built around the black nappa blouson",
    "Massimo Dutti's black nappa blouson over your white heavyweight tee, black pleated baggy trousers and black Premiata Bonnies with silver stripes, plus the IX chain and the Rolex. Black from shoulder to shoe; the white tee at the neck and hem keeps it sharp, and the silver picks up the shoes' stripes.",
    ["own_md_leather", "own_af_white_tee", "own_af_black_pleated", "shoe_premiata_allblack", "own_ix_figaro", "own_watch"]),
   ("Special Winter", "All black, textured", "Full black: leather, ribbed knit, wool-feel trousers",
@@ -509,57 +509,51 @@ OUTFITS = [
   ("Special Autumn", "Poker table", "Poker night: give nothing away",
    "Tonal from the top down: your adidas Firebird cotton-twill track jacket (Blanch Cargo) over the Nude Project ivory tee, the Studio Nicholson cream cords and your A&F Western snapback, with the navy suede Sporty & Rich Spezials as the one dark anchor, plus the Kaleos sunglasses if you want them and the IX chain. The boxy, cropped jacket over wide cords is your best shape, and a track top is a poker-room classic: comfortable for hours and easy to unzip or hang on the chair. Dressed the way poker players do: the cap and sunglasses hide your eyes, a layer you can take off for hours in casino air-conditioning, quiet colours that give nothing away, and no Rolex or bracelets, so nothing signals money or clinks against the chips.",
    ["own_adidas_track_tan", "own_hotel_tee", "own_sn_paolo", "own_spezial_navy", "own_cap_western", "own_sunnies_jaconelli", "own_ix_figaro"]),
-  ("Special Autumn", "Embroidered shirt & black", "Day to dinner: the embroidered shirt with black",
+  ("Autumn", "Embroidered shirt & black", "Day to dinner: the embroidered shirt with black",
    "Your A&F embroidered linen shirt in warm beige, top two buttons open, with the black pleated baggy trousers and white Premiatas, plus the IX chain. Warm beige against black looks dressed up without trying, and the linen keeps you cool through a warm day. Wear the Kaleos sunglasses in the daytime and swap them for the Rolex at dinner.",
    ["own_af_embroidered", "own_af_black_pleated", "own_white_sneakers", "own_ix_figaro", "own_sunnies_jaconelli", "own_watch"]),
-  ("Special Autumn", "Black leather & ivory", "Standout: Massimo Dutti black nappa blouson",
+  ("Autumn", "Black leather & ivory", "Standout: Massimo Dutti black nappa blouson",
    "The black nappa blouson over one column of ivory: your COS cream ladder-stitch, the A&F cream jeans and the off-white Premiatas, with the Rolex and the IX bracelet. The knit and the jeans are the same soft ivory, so the light half reads as one piece and the leather frames it. The black star on the Premiatas repeats the jacket at your feet, and silver keeps it cool.",
    ["own_md_leather", "own_cos_cream", "own_af_cream", "own_white_sneakers", "own_watch", "own_ix_figaro_bracelet"]),
-  ("Special Autumn", "Black leather & ice denim", "Standout: Massimo Dutti black nappa blouson",
+  ("Autumn", "Black leather & ice denim", "Standout: Massimo Dutti black nappa blouson",
    "The classic: the black nappa blouson over your bright white A&F tee, the icy light-wash baggy jeans and the off-white Premiatas, with the IX chain and the Rolex. Everything under the jacket is cool (pure white, pale blue, white shoes with black details), so the black sits naturally on top.",
    ["own_md_leather", "own_af_white_tee", "own_lightwash", "own_white_sneakers", "own_ix_figaro", "own_watch"]),
-  ("Special Autumn", "Black leather & panna cord", "Standout: Massimo Dutti black nappa blouson",
+  ("Autumn", "Black leather & panna cord", "Standout: Massimo Dutti black nappa blouson",
    "The black nappa blouson over a warm cream column: your A&F cream tee, the Studio Nicholson panna cords and the off-white Spezials, with the IX chain and the Rolex. The cream tee instead of a bright white one, because pure white next to panna makes the cords look yellow; the Spezials' off-white and gum sole stay in the same warm family.",
    ["own_md_leather", "own_af_tee_cream", "own_sn_paolo", "own_spezial_cream", "own_ix_figaro", "own_watch"]),
   ("Special Autumn", "Slate blue & navy", "Your COS boiled merino in L, dressed for dinner",
    "Your COS slate-blue boiled merino over the COS navy pleated wide-leg trousers and brown suede Premiatas, with the Rolex and the All Blues bracelet. The soft, greyed blue over deep navy is one cool column from light to dark, and the brown suede is the single warm note. Smooth boiled merino is dressier than a chunky knit, so this one works for dinner.",
    ["own_cos_blue", "own_cos_navy_trouser", "own_premiata", "own_watch", "own_cuban_bracelet"]),
-  ("Special Autumn", "Black leather & slate blue", "Standout: Massimo Dutti black nappa blouson",
+  ("Autumn", "Black leather & slate blue", "Standout: Massimo Dutti black nappa blouson",
    "The black nappa blouson over your COS slate-blue boiled merino, the neutral grey Levi's and the off-white Premiatas, with the Rolex and the IX bracelet. Everything under the jacket is cool and slightly greyed (blue, grey, off-white with black details), so the black belongs; the Premiatas' black star repeats the jacket at your feet.",
    ["own_md_leather", "own_cos_blue", "own_levis_grey", "own_white_sneakers", "own_watch", "own_ix_figaro_bracelet"]),
-  ("Special Autumn", "Black leather, white tee & jeans", "Train by day, Seinfeld at night",
+  ("Autumn", "Black leather, white tee & jeans", "Train by day, Seinfeld at night",
    "Your bright white A&F tee, black baggy jeans and burgundy Sambas all day, then the black nappa blouson on top for the night, with the IX chain and the Rolex. Black, white and burgundy: the clothes are pure black and white, so the Sambas are the one colour, and the black jeans repeat the jacket so the leather belongs. By day, Kaleos instead of the Rolex.",
    ["own_md_leather", "own_af_white_tee", "own_af_black_jeans", "own_samba_maroon", "own_ix_figaro", "own_watch"]),
   ("Special Autumn", "Black leather & pinstripe shirt", "Dinner: your Nude Project shirt under the black leather",
    "Massimo Dutti's black nappa blouson over your Nude Project Bryant shirt, top two buttons open with nothing underneath, black pleated baggy trousers and the off-white Premiatas, with the IX chain and the Rolex. Black from shoulder to shoe frames the taupe-grey pinstripe, the white stripes echo the Premiatas, and their black star repeats the jacket at your feet. The jacket covers the back print, so it reads quiet and elegant at dinner; take it off and the yellow print is the surprise.",
    ["own_md_leather", "own_nude_bryant", "own_af_black_pleated", "own_white_sneakers", "own_ix_figaro", "own_watch"]),
-  ("Special Autumn", "Navy & indigo, Ford jacket", "Standout: the Ford × Percival quilted harrington, the look you sent",
-   "Percival's quilted navy Ford jacket over your bright white A&F tee and your A&F dark-rinse baggy jeans, so everything sits in one cool family from navy to indigo, and the white grid stitching repeats the white tee. The off-white Spezials are the one light, warm note at the bottom: the cream lifts the dark jeans, the gum sole brings the warmth the photo's tan suede gives, and the burgundy stripes pick up the red Percival Division patch.",
-   ["own_ford_garage", "own_af_white_tee", "own_af_darkrinse", "own_spezial_cream", "own_ix_figaro", "own_cuban_bracelet"]),
   ("Special Autumn", "Grey harrington, all black", "Standout: Percival's Wilde harrington in grey birdseye wool",
-   "Percival's grey birdseye wool harrington open over your black heavyweight tee and black pleated baggy trousers: grey wool over all black, a dressier take on #95 and #96. The white Premiatas' black star ties the shoes in, and the Rolex and the IX chain keep it for dinner.",
+   "Percival's grey birdseye wool harrington open over your black heavyweight tee and black pleated baggy trousers: grey wool over all black, a dressier take on #{Black leather, white tee} and #{All black, textured}. The white Premiatas' black star ties the shoes in, and the Rolex and the IX chain keep it for dinner.",
    ["jacket_wilde", "own_af_tee_black", "own_af_black_pleated", "own_white_sneakers", "own_watch", "own_ix_figaro"]),
-  ("Special Autumn", "Grid check & stone", "Standout: Percival's Wallis grid-check overshirt",
+  ("Autumn", "Grid check & stone", "Standout: Percival's Wallis grid-check overshirt",
    "Percival's Wallis overshirt, a navy, olive and ecru patchwork check, worn open like a light jacket over your cream tee, with your khaki baggy jeans. The cream tee and stone denim pick up the ecru squares, so the base is one warm light tone and the check does the talking. Loud top, so a calm shoe: the navy Spezials echo the navy squares. Snap it closed to the chest when it's cooler and it reads as a shirt-jacket.",
    ["overshirt_wallis", "own_af_tee_cream", "own_beige_jeans", "own_spezial_navy", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
-  ("Special Autumn", "Blue check & chocolate", "Standout: Percival's Hinsley boxy shirt in blue check",
+  ("Autumn", "Blue check & chocolate", "Standout: Percival's Hinsley boxy shirt in blue check",
    "Percival's own pairing: the blue Hinsley, boxy and cropped to the waistband, over your white tank with the top two or three buttons open, and your dark brown pleated trousers. Blue against chocolate is the contrast, so the shoe just lifts it: the off-white Spezials pick up the white lines in the check.",
    ["shirt_hinsley_blue", "own_af_tank_white", "own_af_brown", "own_spezial_cream", "own_ix_figaro", "own_sunnies_jaconelli"]),
-  ("Special Autumn", "Brown micro-check & mid-blue", "Standout: Percival's Hinsley boxy shirt in brown micro-check",
+  ("Autumn", "Brown micro-check & mid-blue", "Standout: Percival's Hinsley boxy shirt in brown micro-check",
    "The brown Hinsley over your white tank, top buttons open, with your mid-blue baggy jeans. Its fine blue and white lines bridge the denim on their own, and a thin red stripe runs through the check. The clothes are quiet and earthy, so the burgundy Sambas are the pop and repeat that red stripe.",
    ["shirt_hinsley_brown", "own_af_tank_white", "own_midwash", "own_samba_maroon", "own_ix_figaro", "own_cuban_bracelet"]),
-  ("Special Autumn", "The pint", "Standout: the Guinness × Percival embroidered Oxford",
+  ("Autumn", "The pint", "Standout: the Guinness × Percival embroidered Oxford",
    "Black and white like a pint: the white Guinness Oxford, boxy and cropped, over your white tank with the top buttons open, and your black baggy jeans. A light top and white shoes with black trousers, your rule, and the white Premiatas' black star repeats the black Guinness embroidery on the pocket. For the pub or dinner, with the Rolex.",
    ["shirt_guinness", "own_af_tank_white", "own_af_black_jeans", "own_white_sneakers", "own_ix_figaro", "own_watch"]),
-  ("Special Autumn", "Pink check & dark rinse", "Standout: Percival's Hinsley boxy shirt in pink check",
+  ("Autumn", "Pink check & dark rinse", "Standout: Percival's Hinsley boxy shirt in pink check",
    "The pink Hinsley (pink with blue lines) over your white tank, top buttons open, with your A&F dark-rinse baggy jeans. The pink is the statement, so the shoe stays calm and light: the white Premiatas keep the bottom half from going dark and match the check's white lines.",
    ["shirt_hinsley_pink", "own_af_tank_white", "own_af_darkrinse", "own_white_sneakers", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
-  ("Special Autumn", "Forest popover & cream", "Standout: Percival's Dudley boxy popover in forest green",
+  ("Autumn", "Forest popover & cream", "Standout: Percival's Dudley boxy popover in forest green",
    "Percival's own styling in your pieces: the deep bottle-green Dudley, boxy with a polo collar and a chest pocket, with your cream baggy jeans. Green and burgundy is the classic autumn contrast, so the burgundy Sambas are the pop, and the Western cap's cream and brown keep it warm.",
    ["sweat_dudley_forest", "own_af_cream", "own_samba_maroon", "own_cap_western", "own_cuban_bracelet"]),
-  ("Special Autumn", "Pink check under the Ford jacket", "A second way to wear #115: the pink Hinsley under the Ford jacket",
-   "The pink Hinsley over your white tank, top buttons open, under the navy quilted Ford × Percival jacket, with the dark-rinse jeans. The check's blue lines tie the pink to the navy, and the off-white Spezials' burgundy stripes and the jacket's red patch pick up the pink. Only the shirt is an extra buy: the jacket and jeans are yours.",
-   ["own_ford_garage", "shirt_hinsley_pink", "own_af_tank_white", "own_af_darkrinse", "own_spezial_cream", "own_ix_figaro"]),
   # ---- Suits & gala: the Massimo Dutti suit and the pieces bought for the 19 Dec 2026 gala ----
   ("Suits & gala", "The gala", "19 Dec gala: your Massimo Dutti suit, the 'quiet luxury, croc' mix",
    "The full anthracite double-breasted suit, buttoned, over the crisp white Pima shirt and your E. Marinella navy tie with small gold flowers, with the black Weejuns and dark grey knee-high socks. A printed silk tie is the classic partner for flannel; the navy stays in the anthracite, white and silver palette, and the little gold flowers catch the light at night. The croc belt only shows when the jacket opens, so the tie stays the one statement. Rolex for the dinner.",
@@ -627,6 +621,12 @@ OUTFITS = [
   ("Percival", "Cream check & chocolate", "New: your cream-check Percival Hinsley with chocolate",
    "The cream-check Hinsley over the white tank, top buttons open, with the dark brown pleated baggies and the burgundy Sambas. The check's grey-taupe lines pick up the chocolate, so the light shirt and dark trousers read as one earthy family, and because the check is quiet, the burgundy Sambas give it the pop. The Kaleos and the Cuban bracelet for a weekend lunch.",
    ["own_hinsley_cream", "own_af_tank_white", "own_af_brown", "own_samba_maroon", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
+  ("Percival", "Navy & indigo, Ford jacket", "Standout: the Ford × Percival quilted harrington, the look you sent",
+   "Percival's quilted navy Ford jacket over your bright white A&F tee and your A&F dark-rinse baggy jeans, so everything sits in one cool family from navy to indigo, and the white grid stitching repeats the white tee. The off-white Spezials are the one light, warm note at the bottom: the cream lifts the dark jeans, the gum sole brings the warmth the photo's tan suede gives, and the burgundy stripes pick up the red Percival Division patch.",
+   ["own_ford_garage", "own_af_white_tee", "own_af_darkrinse", "own_spezial_cream", "own_ix_figaro", "own_cuban_bracelet"]),
+  ("Percival", "Pink check under the Ford jacket", "A second way to wear #{Navy & indigo, Ford jacket}: the pink Hinsley under the Ford jacket",
+   "The pink Hinsley over your white tank, top buttons open, under the navy quilted Ford × Percival jacket, with the dark-rinse jeans. The check's blue lines tie the pink to the navy, and the off-white Spezials' burgundy stripes and the jacket's red patch pick up the pink. Only the shirt is an extra buy: the jacket and jeans are yours.",
+   ["own_ford_garage", "shirt_hinsley_pink", "own_af_tank_white", "own_af_darkrinse", "own_spezial_cream", "own_ix_figaro"]),
   ("Percival", "Ford jacket & khaki", "New: the Ford harrington over your Day in Porto look",
    "The Ford jacket open over the A&F cream tee, with the khaki baggy jeans and the burgundy Sambas: your Day in Porto look with the Ford on top. The buttery tee and light-stone jeans keep the base warm under the navy, a harrington with khaki is a classic, and the burgundy Sambas pick up the red Percival Division patch. The Kaleos and the Cuban bracelet.",
    ["own_ford_garage", "own_af_tee_cream", "own_beige_jeans", "own_samba_maroon", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
@@ -1039,11 +1039,11 @@ VIBE = {
 OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists(os.path.join(HERE, "owned.json")) else {}
 
 SEASON_INFO = {
-  "Suits & gala": ("Your suits", "Together for the gala and weddings, apart for dinners and weekends", "The Massimo Dutti anthracite double-breasted (blazer 48, trousers 40) with the pieces bought for the 19 Dec gala, and your navy Alfaiataria Lusitana wedding suit with the black double monks. Tap the small ties under the tie in #128 and in the wedding look to switch between your ties; each one says when it works best."),
+  "Suits & gala": ("Your suits", "Together for the gala and weddings, apart for dinners and weekends", "The Massimo Dutti anthracite double-breasted (blazer 48, trousers 40) with the pieces bought for the 19 Dec gala, and your navy Alfaiataria Lusitana wedding suit with the black double monks. Tap the small ties under the tie in #{The gala} and in the wedding look to switch between your ties; each one says when it works best."),
   "Hoodies": ("Your A&F Heritage hoodies", "Weekend street: heavy fleece, small script logo", "Washed blue and dark brown, oversized with a drop shoulder. Wear them over a tee so a line of white shows at the neck, with baggy jeans and sneakers; under the brown puffer or a jacket when it's cold."),
   "Percival": ("Your Percival pieces", "Conrad quarter-zip, cream-check Hinsley, Ford harrington", "Boxy and cropped, with quiet details: the Conrad's tan script, the Hinsley's western pocket, the Ford's grid and patches. Let them be the interest and keep the rest simple: a line of white or cream at the neck, wide trousers, low sneakers. The Hinsley is cropped to the waistband, so wear it out, never tucked."),
   "Loafers": ("Your black Weejuns", "Classy casual: the penny loafer with jeans", "Your Bass Weejuns outside the suit. Let the trousers break softly on the shoe, wear dark socks (invisible ones in summer), match the belt to the shoes or skip it, and keep them for dry days."),
-  "Special occasions": ("For a special day", "One standout piece, the rest from your wardrobe", "The outfits above are your fundamentals. These go a step further: each is built around one piece from a modern, young brand that sets you apart, while staying classy."),
+  "Special occasions": ("For a special day", "Dinners, dates and events", "The looks you dress up for: a proper dinner, a date, a celebration, poker night. Everyday looks live in their season above, even the ones built around a standout piece."),
   "Spring": ("March – May", "Mornings 7–10 °C, afternoons 16–22 °C", "Showers are common (about 110–120 mm a month), so bring a light jacket you can take off."),
   "Summer": ("June – September", "Mornings 13–16 °C, afternoons 24–28 °C, heatwaves 32–35 °C+", "Dry July and August. Evenings cool down, so a light layer helps. September is still warm."),
   "Autumn": ("October – November", "Mornings 8–12 °C, afternoons 15–21 °C", "The rain comes back hard (about 160–175 mm a month). Knits and jackets, and suede on dry days only."),
@@ -1264,6 +1264,16 @@ def build():
     sec = []
     n = 0
     outfit_num = {}
+    _k = 0
+    for _s in seasons:
+        for _o in (special if _s == "Special occasions" else OUTFITS):
+            if _s != "Special occasions" and _o[0] != _s:
+                continue
+            _k += 1
+            outfit_num[_o[1]] = _k
+    def numref(t):
+        # "#{Outfit name}" in any text becomes that outfit's current number, so references survive reordering
+        return re.sub(r"#\{([^}]+)\}", lambda m: "#" + str(outfit_num[m.group(1)]), t)
     for s in seasons:
         cards = []
         for season, name, inspo, note, pieces in (special if s == "Special occasions" else OUTFITS):
@@ -1280,10 +1290,10 @@ def build():
             vibe, occ = VIBE.get(name, ("In between", "Everyday"))
             vcls = {"Street": "v-street", "In between": "v-mid", "Classy": "v-classy"}[vibe]
             cards.append(f'''<article id="o{n}" class="card{' hero' if hero else ''}" data-name="{e(name)}" data-vibe="{vcls}" data-ready="{'yes' if n_all and n_own == n_all else ('one' if n_all - n_own == 1 else 'no')}">{'<div class="herotag">Your reference look</div>' if hero else ''}<header><span class="num">{n:02d}</span><div><h3>{e(name)}</h3>
-<p class="inspo"><span class="vchip {vcls}">{e(vibe)}</span>{('<span class="ochip">' + e(season.split(" ", 1)[1]) + '</span>') if season.startswith("Special ") else ""}<span class="ochip">{e(occ)}</span>{e(inspo)}</p></div><span class="tots"><button class="fav" type="button" aria-pressed="false" aria-label="Save to favourites">☆ Favourite</button><button class="cmp" type="button" aria-pressed="false" aria-label="Add to compare">＋ Compare</button><span class="ownchip">You own {n_own} of {n_all}</span><span class="tot">{("New pieces: " + money(total)) if total else "All pieces you own"}</span></span></header>
-<p class="note">{e(note)}{LAYER_NOTE if "own_ix_figaro" in pieces and "own_sd_pendant" in pieces else ""}</p><div class="tiles">{tiles}</div></article>''')
+<p class="inspo"><span class="vchip {vcls}">{e(vibe)}</span>{('<span class="ochip">' + e(season.split(" ", 1)[1]) + '</span>') if season.startswith("Special ") else ""}<span class="ochip">{e(occ)}</span>{e(numref(inspo))}</p></div><span class="tots"><button class="fav" type="button" aria-pressed="false" aria-label="Save to favourites">☆ Favourite</button><button class="cmp" type="button" aria-pressed="false" aria-label="Add to compare">＋ Compare</button><span class="ownchip">You own {n_own} of {n_all}</span><span class="tot">{("New pieces: " + money(total)) if total else "All pieces you own"}</span></span></header>
+<p class="note">{e(numref(note))}{LAYER_NOTE if "own_ix_figaro" in pieces and "own_sd_pendant" in pieces else ""}</p><div class="tiles">{tiles}</div></article>''')
         si = SEASON_INFO.get(s)
-        info = f'<div class="season"><span class="months">{e(si[0])}</span><span class="temps">{"" if s in ("Special occasions", "Suits & gala", "Loafers", "Hoodies", "Percival") else "Braga: "}{e(si[1])}</span><span class="tip">{e(si[2])}</span></div>' if si else ""
+        info = f'<div class="season"><span class="months">{e(si[0])}</span><span class="temps">{"" if s in ("Special occasions", "Suits & gala", "Loafers", "Hoodies", "Percival") else "Braga: "}{e(si[1])}</span><span class="tip">{e(numref(si[2]))}</span></div>' if si else ""
         sec.append(f'<section id="{sid[s]}"><h2>{e(s)}</h2>{info}{"".join(cards)}</section>')
 
     # sunglasses lookbook
