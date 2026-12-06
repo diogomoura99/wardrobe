@@ -826,6 +826,14 @@
   "image_url": "img/viola-navy-medallion-tie.jpg",
   "match": "exact"
  },
+ "own_viola_black_grenadine": {
+  "brand": "Viola Milano",
+  "name": "Grenadine Garza Grossa unlined tie, 8 cm",
+  "colour": "Black, open-weave silk grenadine (garza grossa)",
+  "url": "https://www.violamilano.com/product/grenadine-garza-grossa-unlined-tie-black-2/",
+  "image_url": "img/tie-viola-black.jpg",
+  "match": "exact"
+ },
  "own_armani_aubergine": {
   "brand": "Giorgio Armani",
   "name": "Silk tie (vintage, new without tags, from Vinted)",

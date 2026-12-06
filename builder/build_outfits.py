@@ -170,6 +170,7 @@ OWNED = {
     "own_marinella_gold_flowers": ("Accessories", "Your E. Marinella navy tie with small gold flowers"),
     "own_marinella_blue_squares": ("Accessories", "Your E. Marinella navy tie with blue squares"),
     "own_viola_navy_medallion": ("Accessories", "Your Viola Milano navy foulard tie"),
+    "own_viola_black_grenadine": ("Accessories", "Your Viola Milano black grenadine tie"),
     "own_armani_aubergine": ("Accessories", "Your Giorgio Armani aubergine tie with medallions"),
     "own_armani_xmas": ("Accessories", "Your Giorgio Armani burgundy & green tie with gold dots"),
     "own_black_double_monk": ("Shoes", "Your black double monk-strap shoes"),
@@ -639,6 +640,7 @@ OUTFITS = [
 TIE_PICKS = {
   "The gala": [
     ("own_marinella_gold_flowers", "Gala night", "The pick: navy with small gold flowers that catch the light at night, and it stays in the anthracite, white and silver palette."),
+    ("own_viola_black_grenadine", "Sharpest", "Your black Viola grenadine: black tie, white shirt and black Weejuns, the 90s Armani look from your references. The open weave keeps the black rich, never sombre, and the croc belt and silver do the rest."),
     ("own_armani_aubergine", "Evening", "Aubergine with small green-gold medallions: richer and moodier, for dinners and parties."),
     ("own_armani_xmas", "Christmas", "Burgundy and green micro-check with small gold rings: Christmas colours, woven and dark, never novelty."),
     ("own_viola_navy_medallion", "Daytime", "Navy foulard with rust and blue medallions: softer, for lunches, christenings and the office. Unbutton the jacket at the table."),
