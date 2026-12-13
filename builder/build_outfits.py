@@ -641,7 +641,7 @@ OUTFITS = [
    ["own_percival_fleece", "own_cos_cream", "own_af_darkrinse", "own_spezial_cream", "own_cap_western", "own_cuban_bracelet"]),
   ("Percival", "Burgundy fleece & navy", "New: the burgundy fleece with navy and pale denim",
    "The fleece over your Arket navy crewneck, with the light-wash baggy jeans and the navy Spezials. Burgundy and navy is the oldest pairing there is, and keeping everything else navy (knit, suede, cap) makes the fleece the only colour. The icy denim lifts the dark top, and the blues are cool like the wine, so nothing fights. For weekend mornings.",
-   ["own_percival_fleece", "own_arket_navy", "own_lightwash", "own_spezial_navy", "own_cap_navy", "own_cuban_bracelet"]),
+   ["own_percival_fleece", "own_arket_navy", "own_lightwash", "own_spezial_navy", "cap_ald_yankees", "own_cuban_bracelet"]),
   ("Percival", "Burgundy fleece & grey", "New: the burgundy fleece over grey on grey",
    "The fleece over your grey YMC Suedehead, with the neutral-grey Levi's and the white Premiatas. Grey on grey is the quietest base you own, so the deep wine does all the talking, and grey keeps burgundy rich rather than loud. The white Premiatas keep the bottom light and clean. The Rolex and the IX bracelet, one on each wrist.",
    ["own_percival_fleece", "own_ymc_grey", "own_levis_grey", "own_white_sneakers", "own_watch", "own_ix_figaro_bracelet"]),
