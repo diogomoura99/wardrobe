@@ -636,21 +636,21 @@ OUTFITS = [
    "The Ford jacket open over the cream-check Hinsley and the white tank, with the neutral-grey Levi's and the off-white Spezials. Under the navy everything is cool and soft (grey-cream check, white tank, cool grey denim), so the jacket's white grid and the shirt's check read as one family at two scales: a big grid over a small check. The Spezials' burgundy stripes pick up the red patch and their gum sole adds the warmth. Hem the Levi's so they just break on the shoe.",
    ["own_ford_garage", "own_hinsley_cream", "own_af_tank_white", "own_levis_grey", "own_spezial_cream", "own_ix_figaro", "own_cuban_bracelet"]),
   # ---- Percival burgundy wool fleece (bought 13 Dec 2026, size M) ----
-  ("Percival", "Burgundy fleece & cream knit", "New: your Percival burgundy wool fleece, the way Percival styles it",
-   "Percival's own pairing in your pieces: the burgundy wool fleece over your cream COS ladder-stitch, with the A&F dark-rinse baggy jeans and the off-white Spezials. Cream under a deep wine is the classic: the knit lights the fleece up, and the rigid indigo grounds it the way Percival's dark denim does. The Spezials' cream repeats the knit and their burgundy stripes pick up the fleece. Wear it half-zipped so the knit shows at the collar; the Western cap stands in for the beige cap in Percival's photos.",
-   ["own_percival_fleece", "own_cos_cream", "own_af_darkrinse", "own_spezial_cream", "own_cap_western", "own_cuban_bracelet"]),
-  ("Percival", "Burgundy fleece & navy", "New: the burgundy fleece with navy and pale denim",
-   "The fleece over your Arket navy crewneck, with the light-wash baggy jeans and the navy Spezials. Burgundy and navy is the oldest pairing there is, and keeping everything else navy (knit, suede, cap) makes the fleece the only colour. The icy denim lifts the dark top, and the blues are cool like the wine, so nothing fights. For weekend mornings.",
-   ["own_percival_fleece", "own_arket_navy", "own_lightwash", "own_spezial_navy", "cap_ald_yankees", "own_cuban_bracelet"]),
-  ("Percival", "Burgundy fleece & grey", "New: the burgundy fleece over grey on grey",
-   "The fleece over your grey YMC Suedehead, with the neutral-grey Levi's and the white Premiatas. Grey on grey is the quietest base you own, so the deep wine does all the talking, and grey keeps burgundy rich rather than loud. The white Premiatas keep the bottom light and clean. The Rolex and the IX bracelet, one on each wrist.",
-   ["own_percival_fleece", "own_ymc_grey", "own_levis_grey", "own_white_sneakers", "own_watch", "own_ix_figaro_bracelet"]),
-  ("Percival", "Burgundy fleece, all black", "New: the burgundy fleece over all black, dressed up with the Weejuns",
-   "Everything under the fleece is black: the black heavyweight tee, the black baggy jeans and the Weejuns, the way Percival shoots it with dark shoes. One colour over black is the sharpest way to wear a statement jacket, and the polished penny loafer dresses up the borg enough for dinner out. Figaro on the tee, Rolex on the wrist. Weejuns on dry days; the off-white Spezials if it rains.",
-   ["own_percival_fleece", "own_af_tee_black", "own_af_black_jeans", "own_bass_larson_black", "own_ix_figaro", "own_watch"]),
   ("Percival", "Burgundy fleece, white tee & jeans", "New: the burgundy fleece the simple way, as in Percival's own photo",
    "The easiest way to wear it, and the way Percival's own photo shows it: the burgundy fleece over your white tee, with the mid-blue baggy jeans and the off-white Spezials. A statement jacket wants a plain base: white at the neck makes the deep wine look richer, mid-blue denim is burgundy's classic partner, and the light shoes balance the dark top while their burgundy stripes tie back to it. The Western cap's cream repeats the shoes. A tee under a wool fleece is warm enough for most Braga winter days.",
    ["own_percival_fleece", "own_af_white_tee", "own_midwash", "own_spezial_cream", "own_cap_western", "own_cuban_bracelet"]),
+  ("Percival", "Burgundy fleece & cream knit", "New: Percival's own styling, a cream knit and dark denim",
+   "How Percival styles this fleece on its own site: a cream knit and dark denim. It's also one of the most common burgundy-fleece looks on Pinterest. Your COS ladder-stitch is the cream knit: it lifts the deep wine near your face, and the dark-rinse baggy jeans keep the look rich. Your burgundy Sambas are the same wine one shade lighter, so the jacket and shoes bookend the outfit. The Western cap stands in for the beige cap in Percival's photos. Wear the fleece half-zipped so the knit shows at the collar.",
+   ["own_percival_fleece", "own_cos_cream", "own_af_darkrinse", "own_samba_maroon", "own_cap_western", "own_watch"]),
+  ("Percival", "Burgundy fleece & Oasis", "New: Pinterest's favourite trick, light grey under a burgundy jacket",
+   "Light grey under a burgundy jacket is one of Pinterest's favourite tricks, usually with a grey hoodie. Your Oasis sweatshirt does the same job with more character: a fleece, a band sweatshirt and Spezials is a very 90s terrace look. The sweatshirt's navy panels connect to the navy Spezials, the light-wash jeans keep it bright, and the fleece is the only warm colour. For weekend days out.",
+   ["own_percival_fleece", "own_oasis", "own_lightwash", "own_spezial_navy", "own_cuban_bracelet", "own_watch"]),
+  ("Percival", "Burgundy fleece & blue cable", "New: wine and soft blue, a classic pairing",
+   "Burgundy and soft blue is a classic pairing, like a wine tie on a blue shirt. Your blue cable knit keeps it fresh, and the cables and the deep pile are two textures that suit each other. Cream jeans and off-white Spezials keep the bottom light and soft, and the Spezials' burgundy stripes tie back to the jacket. It's your favourite AirCloud & cable with the fleece in place of the puffer.",
+   ["own_percival_fleece", "own_blue_cable", "own_af_cream", "own_spezial_cream", "own_watch", "own_ix_figaro_bracelet"]),
+  ("Percival", "Burgundy fleece, white tee & black jeans", "New: the night version, white tee and black baggy jeans",
+   "For evenings: your favourite Black leather, white tee & jeans, with the fleece instead of the leather. A white tee and black baggy jeans are the cleanest base you own, so the wine is the only colour. Pinterest's darker burgundy-jacket looks are built the same way, with a white top and black or charcoal wide jeans. The white Premiatas repeat the tee, following your rule of light shoes with black trousers. The figaro sits at the collar, and the Rolex is there for dinner.",
+   ["own_percival_fleece", "own_af_white_tee", "own_af_black_jeans", "own_white_sneakers", "own_ix_figaro", "own_watch"]),
 ]
 
 # tie selector: (tie, when, why). The first tie is the one in the outfit; tap another to swap it in.
@@ -794,8 +794,11 @@ PIECE_ALT = {
   "Chocolate leather": [("own_cos_cream", "Lighter for warm days", ["own_af_white_tee"]), ("own_af_brown", "Also great here", ["own_sn_paolo"])],
   "Poker table": [("own_adidas_track_tan", "Other layers", ["own_polo_harrington", "own_navy_zip_knit", "own_brown_jacket_af"]), ("own_spezial_navy", "Warmer option (with the brown barn jacket)", ["own_samba_maroon"])],
   "Embroidered shirt & black": [("own_white_sneakers", "Also great here", ["own_spezial_cream"])],
-  "Burgundy fleece, all black": [("own_bass_larson_black", "If it rains", ["own_spezial_cream"], "Rubber soles and an off-white upper: the black stays sharp and the burgundy stripes pick up the fleece.")],
   "Burgundy fleece, white tee & jeans": [("own_af_white_tee", "Other tee colour", ["own_af_tee_cream"], "Cream is softer and warmer, white is crisper; both work under the burgundy."), ("own_spezial_cream", "Tonal option", ["own_samba_maroon"], "The same wine hue as the fleece in a lighter shade, so the shoes repeat the jacket instead of contrasting with it.")],
+  "Burgundy fleece & cream knit": [("own_af_darkrinse", "Like your pin", ["own_lightwash"], "Light-wash jeans, as in the brown-jacket look you pinned twice: brighter and more casual."), ("own_samba_maroon", "Closer to Percival", ["own_premiata"], "Brown suede Premiatas: nearer the dark leather shoes in Percival's photos, and a little smarter.")],
+  "Burgundy fleece & Oasis": [("own_spezial_navy", "Tonal option", ["own_samba_maroon"], "Burgundy Sambas, as in your Oasis day: the same wine as the fleece, one shade lighter.")],
+  "Burgundy fleece & blue cable": [("own_blue_cable", "Other blue knit", ["own_arket_blue_heavy"], "Your Arket heavy knit: a plainer, clearer blue; the cable has more texture.")],
+  "Burgundy fleece, white tee & black jeans": [("own_white_sneakers", "Tonal option", ["own_samba_maroon"], "Burgundy Sambas, as in Black leather, white tee & jeans: wine at the top and at the feet.")],
 }
 
 # "Add on top when it's cold" boxes for jacket-less outfits that get worn in cold weather (review of 13 Dec 2026).
@@ -994,7 +997,7 @@ NECK_WEAR = {
   "Black polo & pinstripe": ("On skin, inside the polo", "in the V of the Johnny collar, where the silver stands out against the black."),
   "Blue linen & pinstripe": ("Outside the tank, inside the shirt", "on the white tank, framed by the open collar."),
   "Brown linen & pinstripe": ("Outside the tank, inside the shirt", "on the white tank, framed by the open collar."),
-  "Burgundy fleece, all black": ("Outside the tee", "at the collar, at your usual 45 cm, framed by the open fleece."),
+  "Burgundy fleece, white tee & black jeans": ("Outside the tee", "at the collar, at your usual 45 cm, framed by the open fleece."),
 }
 
 # other jackets to try on in the mirror (owned first; same colour family and warmth)
@@ -1176,11 +1179,11 @@ VIBE = {
   "Black polo & pinstripe": ("Classy", "Summer evening"),
   "Blue linen & pinstripe": ("In between", "Lunch / day out"),
   "Brown linen & pinstripe": ("In between", "Daytime"),
-  "Burgundy fleece & cream knit": ("Street", "Weekend"),
-  "Burgundy fleece & navy": ("Street", "Weekend"),
-  "Burgundy fleece & grey": ("In between", "Everyday / city"),
-  "Burgundy fleece, all black": ("In between", "Dinner / night out"),
   "Burgundy fleece, white tee & jeans": ("Street", "Everyday / city"),
+  "Burgundy fleece & cream knit": ("In between", "Weekend / city"),
+  "Burgundy fleece & Oasis": ("Street", "Weekend"),
+  "Burgundy fleece & blue cable": ("In between", "Everyday"),
+  "Burgundy fleece, white tee & black jeans": ("In between", "Dinner / night out"),
 }
 
 OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists(os.path.join(HERE, "owned.json")) else {}
@@ -1188,7 +1191,7 @@ OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists
 SEASON_INFO = {
   "Suits & gala": ("Your suits", "Together for the gala and weddings, apart for dinners and weekends", "The Massimo Dutti anthracite double-breasted (blazer 48, trousers 40) with the pieces bought for the 19 Dec gala, and your navy Alfaiataria Lusitana wedding suit with the black double monks. Tap the small ties under the tie in #{The gala} and in the wedding look to switch between your ties; each one says when it works best."),
   "Hoodies": ("Your A&F Heritage hoodies", "Weekend street: heavy fleece, small script logo", "Washed blue and dark brown, oversized with a drop shoulder. Wear them over a tee so a line of white shows at the neck, with baggy jeans and sneakers; under the brown puffer or a jacket when it's cold."),
-  "Percival": ("Your Percival pieces", "Conrad quarter-zip, cream-check Hinsley, Ford harrington, burgundy fleece", "Boxy and cropped, with quiet details: the Conrad's tan script, the Hinsley's western pocket, the Ford's grid and patches. Let them be the interest and keep the rest simple: a line of white or cream at the neck, wide trousers, low sneakers. The Hinsley is cropped to the waistband, so wear it out, never tucked. The burgundy fleece is the loud one: keep what's under it simple (a white tee, or one quiet colour: cream, navy, grey or black) and let the jeans do the rest. Your burgundy Sambas are the same wine in a lighter shade, so they echo it rather than clash."),
+  "Percival": ("Your Percival pieces", "Conrad quarter-zip, cream-check Hinsley, Ford harrington, burgundy fleece", "Boxy and cropped, with quiet details: the Conrad's tan script, the Hinsley's western pocket, the Ford's grid and patches. Let them be the interest and keep the rest simple: a line of white or cream at the neck, wide trousers, low sneakers. The Hinsley is cropped to the waistband, so wear it out, never tucked. The burgundy fleece is the loud one, so what goes under it stays quiet: white, cream, light grey or soft blue on top, and denim, cream or black below. Your burgundy Sambas are the same wine one shade lighter, so they can repeat it at your feet."),
   "Loafers": ("Your black Weejuns", "Classy casual: the penny loafer with jeans", "Your Bass Weejuns outside the suit. Let the trousers break softly on the shoe, wear dark socks (invisible ones in summer), match the belt to the shoes or skip it, and keep them for dry days."),
   "Special occasions": ("For a special day", "Dinners, dates and events", "The looks you dress up for: a proper dinner, a date, a celebration, poker night. Everyday looks live in their season above, even the ones built around a standout piece."),
   "Spring": ("March – May", "Mornings 7–10 °C, afternoons 16–22 °C", "Showers are common (about 110–120 mm a month), so bring a light jacket you can take off."),
