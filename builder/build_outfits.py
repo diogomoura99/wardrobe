@@ -648,6 +648,9 @@ OUTFITS = [
   ("Percival", "Burgundy fleece, all black", "New: the burgundy fleece over all black, dressed up with the Weejuns",
    "Everything under the fleece is black: the black heavyweight tee, the black baggy jeans and the Weejuns, the way Percival shoots it with dark shoes. One colour over black is the sharpest way to wear a statement jacket, and the polished penny loafer dresses up the borg enough for dinner out. Figaro on the tee, Rolex on the wrist. Weejuns on dry days; the off-white Spezials if it rains.",
    ["own_percival_fleece", "own_af_tee_black", "own_af_black_jeans", "own_bass_larson_black", "own_ix_figaro", "own_watch"]),
+  ("Percival", "Burgundy fleece, white tee & jeans", "New: the burgundy fleece the simple way, as in Percival's own photo",
+   "The easiest way to wear it, and the way Percival's own photo shows it: the burgundy fleece over your white tee, with the mid-blue baggy jeans and the off-white Spezials. A statement jacket wants a plain base: white at the neck makes the deep wine look richer, mid-blue denim is burgundy's classic partner, and the light shoes balance the dark top while their burgundy stripes tie back to it. The Western cap's cream repeats the shoes. A tee under a wool fleece is warm enough for most Braga winter days.",
+   ["own_percival_fleece", "own_af_white_tee", "own_midwash", "own_spezial_cream", "own_cap_western", "own_cuban_bracelet"]),
 ]
 
 # tie selector: (tie, when, why). The first tie is the one in the outfit; tap another to swap it in.
@@ -792,6 +795,7 @@ PIECE_ALT = {
   "Poker table": [("own_adidas_track_tan", "Other layers", ["own_polo_harrington", "own_navy_zip_knit", "own_brown_jacket_af"]), ("own_spezial_navy", "Warmer option (with the brown barn jacket)", ["own_samba_maroon"])],
   "Embroidered shirt & black": [("own_white_sneakers", "Also great here", ["own_spezial_cream"])],
   "Burgundy fleece, all black": [("own_bass_larson_black", "If it rains", ["own_spezial_cream"], "Rubber soles and an off-white upper: the black stays sharp and the burgundy stripes pick up the fleece.")],
+  "Burgundy fleece, white tee & jeans": [("own_af_white_tee", "Other tee colour", ["own_af_tee_cream"], "Cream is softer and warmer, white is crisper; both work under the burgundy."), ("own_spezial_cream", "Tonal option", ["own_samba_maroon"], "The same wine hue as the fleece in a lighter shade, so the shoes repeat the jacket instead of contrasting with it.")],
 }
 
 # "Add on top when it's cold" boxes for jacket-less outfits that get worn in cold weather (review of 13 Dec 2026).
@@ -1176,6 +1180,7 @@ VIBE = {
   "Burgundy fleece & navy": ("Street", "Weekend"),
   "Burgundy fleece & grey": ("In between", "Everyday / city"),
   "Burgundy fleece, all black": ("In between", "Dinner / night out"),
+  "Burgundy fleece, white tee & jeans": ("Street", "Everyday / city"),
 }
 
 OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists(os.path.join(HERE, "owned.json")) else {}
@@ -1183,7 +1188,7 @@ OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists
 SEASON_INFO = {
   "Suits & gala": ("Your suits", "Together for the gala and weddings, apart for dinners and weekends", "The Massimo Dutti anthracite double-breasted (blazer 48, trousers 40) with the pieces bought for the 19 Dec gala, and your navy Alfaiataria Lusitana wedding suit with the black double monks. Tap the small ties under the tie in #{The gala} and in the wedding look to switch between your ties; each one says when it works best."),
   "Hoodies": ("Your A&F Heritage hoodies", "Weekend street: heavy fleece, small script logo", "Washed blue and dark brown, oversized with a drop shoulder. Wear them over a tee so a line of white shows at the neck, with baggy jeans and sneakers; under the brown puffer or a jacket when it's cold."),
-  "Percival": ("Your Percival pieces", "Conrad quarter-zip, cream-check Hinsley, Ford harrington, burgundy fleece", "Boxy and cropped, with quiet details: the Conrad's tan script, the Hinsley's western pocket, the Ford's grid and patches. Let them be the interest and keep the rest simple: a line of white or cream at the neck, wide trousers, low sneakers. The Hinsley is cropped to the waistband, so wear it out, never tucked. The burgundy fleece is the loud one: wear it over one quiet colour (cream, navy, grey or black) and leave the burgundy Sambas out, because two slightly different burgundies look like a near-miss. A thin red stripe, like the off-white Spezials', is enough."),
+  "Percival": ("Your Percival pieces", "Conrad quarter-zip, cream-check Hinsley, Ford harrington, burgundy fleece", "Boxy and cropped, with quiet details: the Conrad's tan script, the Hinsley's western pocket, the Ford's grid and patches. Let them be the interest and keep the rest simple: a line of white or cream at the neck, wide trousers, low sneakers. The Hinsley is cropped to the waistband, so wear it out, never tucked. The burgundy fleece is the loud one: keep what's under it simple (a white tee, or one quiet colour: cream, navy, grey or black) and let the jeans do the rest. Your burgundy Sambas are the same wine in a lighter shade, so they echo it rather than clash."),
   "Loafers": ("Your black Weejuns", "Classy casual: the penny loafer with jeans", "Your Bass Weejuns outside the suit. Let the trousers break softly on the shoe, wear dark socks (invisible ones in summer), match the belt to the shoes or skip it, and keep them for dry days."),
   "Special occasions": ("For a special day", "Dinners, dates and events", "The looks you dress up for: a proper dinner, a date, a celebration, poker night. Everyday looks live in their season above, even the ones built around a standout piece."),
   "Spring": ("March – May", "Mornings 7–10 °C, afternoons 16–22 °C", "Showers are common (about 110–120 mm a month), so bring a light jacket you can take off."),
