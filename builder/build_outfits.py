@@ -614,7 +614,7 @@ OUTFITS = [
    "The Conrad over the cream tee, with the A&F olive pleated baggies and the off-white Spezials. Navy and olive are a quiet, grown-up pairing, and the script's tan warms them both. The clothes are muted, so the off-white Spezials lift it at your feet, and their cream and gum repeat the cream at the neck. The Kaleos by day.",
    ["own_conrad_navy", "own_af_tee_cream", "own_af_olive_pleated", "own_spezial_cream", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
   ("Percival", "Navy zip & light denim", "New: your Percival Conrad quarter-zip, the way Percival wears it",
-   "The Conrad over the white tee (a line of white at the neck), with the light-wash baggy jeans and the burgundy Sambas. Navy, bright white and icy denim are all cool, so it reads clean and easy, and the Sambas are the one pop: your navy-and-burgundy pairing. Nothing fussy, the way Percival styles it. When it's cold: the COS waxed jacket is the cleanest match (khaki and a chocolate collar against the navy and icy denim, with the tan script tying the brown in); the Ford harrington is warmer and keeps it all cool, its red patch picking up the Sambas; on the coldest days, the brown AirCloud, with the Conrad unzipped so the two high collars don't stack.",
+   "The Conrad over the white tee (a line of white at the neck), with the light-wash baggy jeans and the burgundy Sambas. Navy, bright white and icy denim are all cool, so it reads clean and easy, and the Sambas are the one pop: your navy-and-burgundy pairing. Nothing fussy, the way Percival styles it.",
    ["own_conrad_navy", "own_af_white_tee", "own_lightwash", "own_samba_maroon", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
   ("Percival", "Cream check & black", "New: your cream-check Percival Hinsley, light over black",
    "Your cream-check Hinsley, boxy and cropped to the waistband (wear it out), over the white tank with the top two or three buttons open, with the black pleated baggies and the white Premiatas. The check's grey lines tie the light shirt to the black trousers, the bright white tank matches the shirt's white ground, and the Premiatas' black star repeats the trousers: light top, black trousers, white shoes. Figaro on the tank, Rolex on the wrist.",
@@ -727,9 +727,8 @@ PIECE_ALT = {
   "Pink check under the Ford jacket": [("own_ford_garage", "Backup jacket", ["own_polo_harrington"])],
   "Navy & indigo, Ford jacket": [("own_spezial_cream", "Bolder option", ["own_samba_maroon"]), ("own_ford_garage", "Backup jacket", ["own_polo_harrington"])],
   "Navy zip & panna cord": [("own_premiata", "Bolder option", ["own_samba_maroon"])],
-  "Navy zip & light denim": [("own_conrad_navy", "Add on top when it's cold", ["own_cos_waxed", "own_ford_garage", "own_aircloud_brown"])],
   "Cream check & black": [("own_hinsley_cream", "Add on top when it's cold", ["own_md_leather"])],
-  "Cream check & chocolate": [("own_hinsley_cream", "Add on top when it's cold", ["own_brown_jacket_af"])],
+  "Cream check & chocolate": [("own_hinsley_cream", "Add on top when it's cold", ["own_brown_jacket_af", "own_cos_waxed"])],
   "Ford jacket & khaki": [("own_ford_garage", "Backup jacket", ["own_polo_harrington"])],
   "Cream check under the Ford jacket": [("own_ford_garage", "Backup jacket", ["own_polo_harrington"])],
   "Pinstripe shirt & black jeans": [("own_samba_maroon", "Calmer option", ["own_white_sneakers"])],
@@ -771,7 +770,7 @@ PIECE_ALT = {
   "Grey tee & navy": ("own_af_tee_grey", "Upgrade: add on top", ["own_polo_harrington"]),
   "Cream tee & light denim": ("own_af_tee_cream", "Upgrade: add on top", ["own_sage_jacket"]),
   "Knit & jeans": [("own_cos_cream", "Upgrade: add on top", ["jacket_suede_bomber"]), ("own_cos_cream", "Upgrade: collar showing", ["own_blue_linen"])],
-  "Paolo & cream tee": [("own_af_tee_cream", "Other tee colour", ["own_af_tee_black", "own_brown_tee"]), ("own_af_tee_cream", "Upgrade: add on top", ["own_brown_jacket_af"])],
+  "Paolo & cream tee": [("own_af_tee_cream", "Other tee colour", ["own_af_tee_black", "own_brown_tee"])],
   "Black leather, white tee": [("own_af_white_tee", "Other tee colour", ["own_af_tee_grey", "own_af_tee_black"]), ("own_af_black_pleated", "Also great here", ["own_af_black_jeans"])],
   "All black, textured": [("knit_black_textured", "Softer version", ["own_ymc_grey"]), ("own_af_black_pleated", "Also great here", ["own_af_black_jeans"])],
   "Tonal chocolate": [("own_arket_alpaca_brown", "Smoother option", ["knit_cashmere_brown"]), ("own_af_brown", "Wool upgrade", ["trouser_wool_brown"]), ("own_premiata", "Fully tonal", ["shoe_premiata_browntonal"])],
@@ -779,6 +778,126 @@ PIECE_ALT = {
   "Poker table": [("own_adidas_track_tan", "Other layers", ["own_polo_harrington", "own_navy_zip_knit", "own_brown_jacket_af"]), ("own_spezial_navy", "Warmer option (with the brown barn jacket)", ["own_samba_maroon"])],
   "Embroidered shirt & black": [("own_white_sneakers", "Also great here", ["own_spezial_cream"])],
 }
+
+# "Add on top when it's cold" boxes for jacket-less outfits that get worn in cold weather (review of 13 Dec 2026).
+# Each entry: (piece the box sits under, owned jackets best first, why). Order: the best look that's warm enough,
+# then a milder or a warmer alternative. Summer and linen looks, and the suits, are left out on purpose.
+COLD_LABEL = "Add on top when it's cold"
+COLD_ALT = {
+  # Autumn
+  "Knit & jeans": ("own_cos_cream", ["own_cos_waxed", "own_ford_garage", "own_aircloud_brown"],
+    "COS: already a look over this knit with the burgundy Sambas (Waxed & cream cord). Ford: its navy picks up the cap and its red patch the Sambas. AirCloud: the coldest days (Tonal brown uses this knit)."),
+  "Knit polo": ("knit_polo", ["own_cos_waxed", "own_check_jacket", "own_ford_garage"],
+    "COS: its chocolate collar repeats the brown polo and the Premiatas. Check: navy and brown, smarter for drinks. Ford: warmer, navy against the brown."),
+  "Night out": ("own_ymc_grey", ["own_cos_waxed", "own_check_jacket"],
+    "COS: its chocolate collar picks up the Premiatas and the belt, and it already works with these cords (Country dinner). Check: dressier, for milder nights (Check jacket uses these cords and shoes)."),
+  "Striped half-zip": ("own_polo_halfzip", ["own_ford_garage", "own_cos_waxed", "own_brown_puffer"],
+    "Ford: navy on navy, and its red patch picks up the red Pony. COS: the brown that the suede-bomber upgrade is after. Ultra: the coldest days."),
+  "Zip cardigan": ("own_navy_zip_knit", ["own_cream_cord_jacket", "own_cos_waxed", "own_aircloud_brown"],
+    "Cream cord: stone over a navy striped knit already works (Cord jacket & stripes). COS: warmer and windproof. AirCloud: the coldest days, brown against the greys."),
+  "Cream & brown": ("own_cos_cream", ["own_cos_waxed", "own_aircloud_brown", "own_check_jacket"],
+    "COS: already a look over this knit with the Sambas (Waxed & cream cord), and its chocolate collar repeats the trousers. AirCloud: the coldest nights (Tonal brown). Check: smarter, for milder nights."),
+  "Studio day": ("own_cos_cream", ["own_cos_waxed", "own_brown_jacket_af", "own_brown_puffer"],
+    "COS: keeps it neutral, khaki between the cream and the ash. Barn jacket: dark coffee anchors the pale neutrals, for milder days. Ultra: the coldest days, brown with the light-blue Spezials."),
+  "Overshirt layers": ("shirt_overshirt", ["own_ford_garage", "own_cos_waxed"],
+    "Ford: navy over a cream tee and khaki jeans is already a look (Ford jacket & khaki), and it breaks up the browns. COS: keeps it earthy."),
+  "Stripes & brown": ("own_stripe_knit", ["own_cream_cord_jacket", "own_cos_waxed", "own_brown_puffer"],
+    "Cream cord: its stone repeats the cream stripes (as in Cord jacket & stripes). COS: warmer, its chocolate collar on the brown trousers. Ultra: the coldest days."),
+  "Guinness, upgraded": ("own_guinness", ["own_brown_jacket_af", "own_brown_puffer"],
+    "Barn jacket: already a look over the Guinness knit with the Sambas (Brown jacket). Ultra: the coldest days, deep brown with the navy. Keep the jacket plain over the graphic."),
+  "Blue & brown": ("own_arket_blue_heavy", ["own_cos_waxed", "own_check_jacket", "own_brown_puffer"],
+    "COS: its chocolate collar repeats the trousers and the Premiatas. Check: smarter for dinner on milder nights. Ultra: the coldest days (Taupe & light blue uses this knit)."),
+  "Brown & burgundy": ("own_arket_alpaca_brown", ["own_cos_waxed", "own_ford_garage"],
+    "COS: already a look over this jumper with the burgundy Sambas (Rainy day). Ford: warmer, navy against the chocolate, its red patch on the Sambas."),
+  "Coastal & navy": ("own_coastal", ["own_ford_garage", "own_brown_jacket_af"],
+    "Ford: the warmer version of the navy harrington this sweater already wears (Navy harrington), repeating the navy trousers and cap. Barn jacket: plain dark coffee, calmer with the pattern."),
+  "Oasis day": ("own_oasis", ["own_black_puffer", "own_md_leather", "own_aircloud_brown"],
+    "Black puffer: already a look with this sweatshirt and the Sambas (Black puffer & burgundy). Leather: the sharper take. AirCloud: brown warms the greys (as in Tonal grey)."),
+  "Blue cable & grey": ("own_blue_cable", ["own_aircloud_brown", "own_brown_jacket_af", "own_md_leather"],
+    "AirCloud: already a look with this knit (AirCloud & cable). Barn jacket: the dark brown that the suede-bomber upgrade is after, for milder days. Leather: a sharper evening, blue and grey under black (as in Black leather & slate blue)."),
+  "Navy & taupe cord": ("own_arket_navy", ["own_cos_waxed", "own_check_jacket", "own_aircloud_brown"],
+    "COS: already a look with this jumper (Waxed & navy) and with the taupe cord and Sambas (Waxed & cream cord). Check: the same idea with pattern (Check & navy). AirCloud: the coldest days."),
+  "Paolo & cream tee": ("own_af_tee_cream", ["own_brown_jacket_af", "own_cos_waxed", "own_brown_puffer"],
+    "Barn jacket: dark coffee and a tan collar frame the cream column. COS: warmer, and it already works with these cords and Premiatas (Country dinner). Ultra: the coldest days."),
+  "Pinstripe shirt & black jeans": ("own_nude_bryant", ["own_md_leather", "own_black_puffer", "own_cream_cord_jacket"],
+    "Leather: already a look over this shirt (Black leather & pinstripe shirt) and over black jeans with burgundy Sambas (Black leather, white tee & jeans). Black puffer: the coldest days. Cream cord: a lighter contrast."),
+  "Embroidered shirt & black": ("own_af_embroidered", ["own_md_leather", "own_cream_cord_jacket"],
+    "Leather: repeats the black trousers and keeps it dressed up for dinner. Cream cord: the softer daytime option, tonal with the beige."),
+  "Pink check & dark rinse": ("shirt_hinsley_pink", ["own_ford_garage", "own_md_leather"],
+    "Ford: this is already your Pink check under the Ford jacket look. Leather: the sharper evening option; pink and black work well."),
+  "Forest popover & cream": ("sweat_dudley_forest", ["own_cos_waxed", "own_brown_jacket_af", "own_brown_puffer"],
+    "COS: khaki and chocolate are made for bottle green. Barn jacket: milder days, its tan collar on the cap. Ultra: the coldest days."),
+  # Winter
+  "Date night": ("own_polo_halfzip", ["own_check_jacket", "own_cos_waxed", "own_brown_jacket_af"],
+    "Check: navy and brown, the outfit's two colours, smart enough for a date. COS: warmer. Barn jacket: the closest you have to the wool-blouson upgrade."),
+  "Grey on black": ("own_ymc_grey", ["own_md_leather", "own_black_puffer"],
+    "Leather: already a look with this knit and the black trousers (Black leather & grey), right for dinner. Black puffer: the coldest nights (Black puffer, done right)."),
+  "Collar & crew": ("own_arket_navy", ["own_cos_waxed", "own_check_jacket"],
+    "COS: it's your Waxed & navy look plus the collar. Check: smarter, for a dinner."),
+  "Sweatshirt & white denim": ("sweat_grey", ["own_ford_garage", "own_aircloud_brown"],
+    "Ford: its navy picks up the Spezials and the cap. AirCloud: the coldest days, brown warming the grey and cream."),
+  "Coffee run": ("own_arket_blue_heavy", ["own_brown_puffer", "own_cos_waxed", "own_ford_garage"],
+    "Ultra: already a look over this knit with the off-white Spezials (Taupe & light blue). COS: its khaki is the warm contrast to all the blues and works with the scarf. Ford: keeps it all cool."),
+  "Blue on black": ("own_blue_cable", ["own_md_leather", "own_black_puffer"],
+    "Leather: repeats the black trousers and keeps brown out of it. Black puffer: the coldest nights."),
+  "Pink stripe night": ("own_ymc_grey", ["own_md_leather", "own_black_puffer"],
+    "Leather: grey and black under black leather is your Black leather & grey look. Black puffer: the coldest nights. The pink stripes stay the only colour."),
+  # Spring
+  "Knit polo & white jeans": ("knit_polo", ["own_check_jacket", "own_cos_waxed", "own_polo_harrington"],
+    "Check: the outfit's brown and navy in one. COS: warmer. Polo harrington: a light spring layer."),
+  "Blue knit & graphic": ("own_arket_blue_heavy", ["own_brown_jacket_af", "own_ford_garage"],
+    "Barn jacket: dark coffee over light blue suits you, and it's light enough for spring. Ford: colder days."),
+  "Weekend hoodie": ("own_rust_hoodie", ["own_ford_garage", "own_cream_cord_jacket"],
+    "Ford: navy against the rust picks up the cap (hood out over the collar). Cream cord: the lighter spring option."),
+  "Oxford & stone": ("shirt_oxford", ["own_cos_waxed", "own_polo_harrington"],
+    "COS: its chocolate collar picks up the brown belt, and it already works with the ash trousers (Waxed & navy). Polo harrington: the crisp, lighter option."),
+  "Rugby & navy": ("own_rugby", ["own_cream_cord_jacket", "own_brown_jacket_af"],
+    "Cream cord: stone over navy stripes, as in Cord jacket & stripes. Barn jacket: the darker option."),
+  "Sunday lunch": ("own_arket_alpaca_brown", ["own_cos_waxed", "own_check_jacket"],
+    "COS: already works over this jumper (Rainy day, Country dinner). Check: chocolate and navy, the outfit's two colours, smarter on milder days."),
+  "Blue & cream": ("own_arket_blue_heavy", ["own_brown_jacket_af", "own_ford_garage"],
+    "Barn jacket: dark brown over light blue and cream, which is what the suede-bomber upgrade is after. Ford: colder days, its navy on the Spezials."),
+  "Cowboys & khaki": ("own_rugby", ["own_sage_jacket", "own_polo_harrington", "own_cream_cord_jacket"],
+    "Sage jacket: stripes, khaki jeans and navy Spezials under it is already a look (Stripes & sage jacket). Polo harrington: the collegiate take. Cream cord: the warmest of the three."),
+  "Navy zip & khaki": ("own_navy_zip_knit", ["own_brown_jacket_af", "own_cream_cord_jacket"],
+    "Barn jacket: its dark coffee matches the Premiatas and its tan collar the khaki. Cream cord: the lighter option over the stripes."),
+  # Special occasions, suits, loafers, hoodies, Percival
+  "Slate blue & navy": ("own_cos_blue", ["own_check_jacket", "own_cos_waxed"],
+    "Check: its navy continues the cool column and its brown repeats the Premiatas, smart enough for dinner. COS: warmer, but it adds more warm colour."),
+  "Flannel & grey knit": ("own_ymc_grey", ["own_md_leather"],
+    "Leather: the one jacket that suits flannel and loafers; it's your Black leather & flannel look with the grey knit."),
+  "Quarter-zip, grey denim & loafers": ("own_conrad_navy", ["own_md_leather", "own_ford_garage"],
+    "Leather: repeats the black Weejuns and keeps it cool and expensive. Ford: warmer and more casual, navy on navy."),
+  "Cream knit & black pleats": ("own_cos_cream", ["own_md_leather"],
+    "Leather: black over the cream knit (as in Black leather & ivory), repeating the trousers and loafers."),
+  "Washed blue & cream": ("own_af_hoodie_blue", ["own_brown_puffer", "own_ford_garage"],
+    "Ultra: this hoodie under it is already your Cold street look. Ford: milder days, its red patch on the Sambas. Hood out over the collar."),
+  "Chocolate hoodie & light denim": ("own_af_hoodie_brown", ["own_ford_garage", "own_cos_waxed"],
+    "Ford: navy against chocolate, its red patch on the Spezials' red stripes. COS: tonal, its chocolate collar matching the hoodie."),
+  "Navy zip & panna cord": ("own_conrad_navy", ["own_cos_waxed", "own_check_jacket"],
+    "COS: its chocolate collar repeats the Premiatas, and it already works with these cords (Country dinner). Check: navy and brown, smart for a date."),
+  "Navy zip & olive": ("own_conrad_navy", ["own_cos_waxed", "own_ford_garage"],
+    "COS: khaki sits between the navy and the olive, and the tan script ties it in. Ford: warmer, navy on navy, its red patch on the Spezials' red stripes."),
+  "Navy zip & light denim": ("own_conrad_navy", ["own_cos_waxed", "own_ford_garage", "own_aircloud_brown"],
+    "COS: the cleanest match, khaki and chocolate against navy and icy denim, with the tan script tying it in. Ford: warmer and keeps it all cool, its red patch on the Sambas. AirCloud: the coldest days; unzip the Conrad so the two high collars don't stack."),
+}
+# one-line reasons for the boxes that were already there
+COLD_WHY = {
+  "Blue check & chocolate": "COS: khaki and chocolate sit right between the blue check and the brown trousers.",
+  "Brown micro-check & mid-blue": "Barn jacket: dark coffee picks up the brown check, for milder days. COS: warmer.",
+  "The pint": "Leather: repeats the black jeans and keeps it sharp for the evening.",
+  "Cream check & black": "Leather: repeats the black trousers, so the light check sits between black and black.",
+  "Cream check & chocolate": "Barn jacket: dark coffee sits with the chocolate trousers, and its tan collar picks up the check. COS: warmer, its chocolate collar on the trousers.",
+  "Pinstripe shirt & brown": "COS: khaki and chocolate suit the taupe stripes and the brown trousers. AirCloud: when it's properly cold.",
+  "Brown linen & taupe cord": "Track jacket: its khaki-beige keeps the warm palette. Polo harrington: navy, for contrast with the light-blue Spezials.",
+  "Brown tee & cream": "Barn jacket: keeps it brown and cream. Track jacket and cream cord: lighter options.",
+}
+for _n, (_p, _alts, _why) in COLD_ALT.items():
+    _cur = PIECE_ALT.get(_n, [])
+    PIECE_ALT[_n] = (list(_cur) if isinstance(_cur, list) else [_cur]) + [(_p, COLD_LABEL, _alts, _why)]
+for _n, _why in COLD_WHY.items():
+    _cur = PIECE_ALT[_n] if isinstance(PIECE_ALT[_n], list) else [PIECE_ALT[_n]]
+    PIECE_ALT[_n] = [(t[0], t[1], t[2], _why) if t[1].startswith("Add on top") and len(t) == 3 else t for t in _cur]
 
 # how to wear the necklaces in each outfit: (where, detail), shown under the chain / pendant tile
 NECKLACES = ("own_ix_figaro", "own_sd_pendant")
@@ -1188,7 +1307,7 @@ def piece_view(k, prod):
     sub = (ALT_HINT.get(k) or p.get("colour", "")) + " · " + money(p.get("price_eur")) + ", to buy"
     return p.get("image_url", ""), p.get("url", "#"), (p.get("brand", "") + " " + p.get("name", "")).replace("Abercrombie & Fitch", "A&F"), sub
 
-def swap_box(kind, alts, prod):
+def swap_box(kind, alts, prod, why=""):
     views = [piece_view(k, prod) for k in alts]
     short = " · ".join(v[2].replace("Your ", "your ") for v in views)
     items = ""
@@ -1196,7 +1315,8 @@ def swap_box(kind, alts, prod):
         pic = ('<img loading="lazy" referrerpolicy="no-referrer" src="' + e(img) + '" alt="">') if img else ""
         tag = ('<i class="trend">' + e(TREND_TAG[k][0]) + '</i><small>' + e(TREND_TAG[k][1]) + '</small>') if k in TREND_TAG else ""
         items += '<a class="swapitem" href="' + e(u) + '" target="_blank" rel="noopener"><span class="swapph">' + pic + '</span><b>' + e(t) + '</b><small>' + e(sub) + '</small>' + tag + '</a>'
-    return '<details class="swapbox"><summary><span class="swaplab">' + kind + ':</span> ' + e(short) + '</summary><div class="swapgrid">' + items + '</div></details>'
+    note = ('<p class="swapwhy">' + e(why) + '</p>') if why else ""
+    return '<details class="swapbox"><summary><span class="swaplab">' + kind + ':</span> ' + e(short) + '</summary><div class="swapgrid">' + items + '</div>' + note + '</details>'
 
 TIE_USED = set()
 
@@ -1220,9 +1340,9 @@ def swaps_for(name, pieces, prod):
             out[inner] = swap_box("Backup if it's in the wash" if inner in OWNED else "Until you buy it", INNER_ALT[name], prod)
     if name in PIECE_ALT:
         entries = PIECE_ALT[name]
-        for piece, label, alts in (entries if isinstance(entries, list) else [entries]):
+        for piece, label, alts, *why in (entries if isinstance(entries, list) else [entries]):
             if piece in pieces:
-                out[piece] = out.get(piece, "") + swap_box(label, alts, prod)
+                out[piece] = out.get(piece, "") + swap_box(label, alts, prod, why[0] if why else "")
     if name in TIE_PICKS:
         picks = TIE_PICKS[name]
         if picks[0][0] in pieces:
@@ -1455,7 +1575,7 @@ def build():
         if it.get("role"):   # live numbers: outfits that use the piece, or offer it in an option box
             nums = sorted({outfit_num[o[1]] for o in OUTFITS if it["role"] in o[4] and o[1] in outfit_num}
                           | {outfit_num[on] for on, ents in PIECE_ALT.items() if on in outfit_num
-                             for _, _, alts in (ents if isinstance(ents, list) else [ents]) if it["role"] in alts})
+                             for _, _, alts, *_ in (ents if isinstance(ents, list) else [ents]) if it["role"] in alts})
         lifts = ("Lifts #" + ", #".join(str(n) for n in nums)) if nums else "No outfits yet"
         return f'''<tr><td class="thumb"><a href="{e(it["url"])}" target="_blank" rel="noopener"><img loading="lazy" referrerpolicy="no-referrer" src="{e(it.get("image_url",""))}" alt="" onerror="this.remove()"></a></td>
 <td><a href="{e(it["url"])}" target="_blank" rel="noopener"><b>{e(it["brand"])}</b>: {e(it["name"])}</a><div class="why">{e(it["colour"])} · size {e(it["size"])} · {lifts}. {e(it.get("why",""))}</div>{(f'<div class="wdeal"><a href="{e(it["deal"]["url"])}" target="_blank" rel="noopener">{e(it["deal"]["text"])}</a></div>') if it.get("deal") else ""}</td>
@@ -1494,7 +1614,7 @@ def build():
 
     ups = {}
     for oname, entries in PIECE_ALT.items():
-        for piece, label, alts in (entries if isinstance(entries, list) else [entries]):
+        for piece, label, alts, *_ in (entries if isinstance(entries, list) else [entries]):
             if label.startswith("Upgrade"):
                 for a in alts:
                     if a in ROLE_INFO and oname in outfit_num:
@@ -1654,7 +1774,7 @@ nav a.navinspo{{background:#efe7f6;color:#5b3f86}}
 .wearhow{{margin-top:6px;font-size:12px;line-height:1.35;background:var(--chip);border-radius:8px;padding:6px 8px}} .wearhow span{{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}} .wearhow b{{color:var(--accent);font-weight:600}}
 .swapbox{{margin-top:6px;font-size:12px}} .swapbox summary{{cursor:pointer;color:var(--accent);list-style:none;line-height:1.35}} .swapbox summary::-webkit-details-marker{{display:none}}
 .swapbox summary::after{{content:" ▾";}} .swapbox[open] summary::after{{content:" ▴";}} .swaplab{{font-weight:600}}
-.swapgrid{{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}} .swapitem{{display:block;text-decoration:none;color:var(--text);background:var(--chip);border-radius:8px;padding:5px}}
+.swapwhy{{margin:6px 2px 0;color:var(--muted);font-size:11px;line-height:1.4}} .swapgrid{{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}} .swapitem{{display:block;text-decoration:none;color:var(--text);background:var(--chip);border-radius:8px;padding:5px}}
 .swapph{{display:block;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:#fff;margin-bottom:4px}} .swapph img{{width:100%;height:100%;object-fit:cover;display:block}}
 .swapitem b{{display:block;font-weight:600;font-size:11px;line-height:1.25}} .swapitem small{{display:block;color:var(--muted);font-size:11px;line-height:1.25}} .swapitem .trend{{display:inline-block;font-style:normal;font-size:10px;font-weight:600;background:#fff;border:1px solid var(--line);border-radius:999px;padding:1px 6px;margin:4px 0 2px}}
 .swap{{display:block;margin-top:6px;font-size:13px;color:var(--muted)}} .swap a{{color:var(--accent)}}
