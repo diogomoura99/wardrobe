@@ -98,6 +98,14 @@
  {
   "cat": "Jackets",
   "brand": "Percival",
+  "item": "Wool Fleece Jacket (burgundy)",
+  "size": "M",
+  "status": "Arriving",
+  "notes": "Bought 13 Dec at the sale price (€195, was €280; free shipping). Percival: regular fit. M is 62 cm armpit to armpit (124 cm chest) and 47 cm across the shoulders: roomier than your Ford (58 cm) and close to the MD leather (63 cm), so a chunky knit fits underneath. Tell me how it fits when it arrives."
+ },
+ {
+  "cat": "Jackets",
+  "brand": "Percival",
   "item": "Wilde Harrington (grey birdseye)",
   "size": "M",
   "status": "Predicted",

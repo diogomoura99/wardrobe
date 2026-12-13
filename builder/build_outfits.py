@@ -114,6 +114,7 @@ OWNED = {
     "own_ford_garage": ("Outerwear", "Your Ford × Percival harrington"),
     "own_hinsley_cream": ("Knitwear & tops", "Your Percival cream-check boxy shirt"),
     "own_conrad_navy": ("Knitwear & tops", "Your Percival navy quarter-zip"),
+    "own_percival_fleece": ("Outerwear", "Your Percival burgundy wool fleece"),
     "own_af_hoodie_blue": ("Knitwear & tops", "Your washed-blue A&F Heritage hoodie"),
     "own_af_hoodie_brown": ("Knitwear & tops", "Your dark brown A&F Heritage hoodie"),
     "own_af_cream": ("Trousers", "Your cream baggy jeans"),
@@ -634,6 +635,19 @@ OUTFITS = [
   ("Percival", "Cream check under the Ford jacket", "New: both Percival pieces together",
    "The Ford jacket open over the cream-check Hinsley and the white tank, with the neutral-grey Levi's and the off-white Spezials. Under the navy everything is cool and soft (grey-cream check, white tank, cool grey denim), so the jacket's white grid and the shirt's check read as one family at two scales: a big grid over a small check. The Spezials' burgundy stripes pick up the red patch and their gum sole adds the warmth. Hem the Levi's so they just break on the shoe.",
    ["own_ford_garage", "own_hinsley_cream", "own_af_tank_white", "own_levis_grey", "own_spezial_cream", "own_ix_figaro", "own_cuban_bracelet"]),
+  # ---- Percival burgundy wool fleece (bought 13 Dec 2026, size M) ----
+  ("Percival", "Burgundy fleece & cream knit", "New: your Percival burgundy wool fleece, the way Percival styles it",
+   "Percival's own pairing in your pieces: the burgundy wool fleece over your cream COS ladder-stitch, with the A&F dark-rinse baggy jeans and the off-white Spezials. Cream under a deep wine is the classic: the knit lights the fleece up, and the rigid indigo grounds it the way Percival's dark denim does. The Spezials' cream repeats the knit and their burgundy stripes pick up the fleece. Wear it half-zipped so the knit shows at the collar; the Western cap stands in for the beige cap in Percival's photos.",
+   ["own_percival_fleece", "own_cos_cream", "own_af_darkrinse", "own_spezial_cream", "own_cap_western", "own_cuban_bracelet"]),
+  ("Percival", "Burgundy fleece & navy", "New: the burgundy fleece with navy and pale denim",
+   "The fleece over your Arket navy crewneck, with the light-wash baggy jeans and the navy Spezials. Burgundy and navy is the oldest pairing there is, and keeping everything else navy (knit, suede, cap) makes the fleece the only colour. The icy denim lifts the dark top, and the blues are cool like the wine, so nothing fights. For weekend mornings.",
+   ["own_percival_fleece", "own_arket_navy", "own_lightwash", "own_spezial_navy", "own_cap_navy", "own_cuban_bracelet"]),
+  ("Percival", "Burgundy fleece & grey", "New: the burgundy fleece over grey on grey",
+   "The fleece over your grey YMC Suedehead, with the neutral-grey Levi's and the white Premiatas. Grey on grey is the quietest base you own, so the deep wine does all the talking, and grey keeps burgundy rich rather than loud. The white Premiatas keep the bottom light and clean. The Rolex and the IX bracelet, one on each wrist.",
+   ["own_percival_fleece", "own_ymc_grey", "own_levis_grey", "own_white_sneakers", "own_watch", "own_ix_figaro_bracelet"]),
+  ("Percival", "Burgundy fleece, all black", "New: the burgundy fleece over all black, dressed up with the Weejuns",
+   "Everything under the fleece is black: the black heavyweight tee, the black baggy jeans and the Weejuns, the way Percival shoots it with dark shoes. One colour over black is the sharpest way to wear a statement jacket, and the polished penny loafer dresses up the borg enough for dinner out. Figaro on the tee, Rolex on the wrist. Weejuns on dry days; the off-white Spezials if it rains.",
+   ["own_percival_fleece", "own_af_tee_black", "own_af_black_jeans", "own_bass_larson_black", "own_ix_figaro", "own_watch"]),
 ]
 
 # tie selector: (tie, when, why). The first tie is the one in the outfit; tap another to swap it in.
@@ -777,6 +791,7 @@ PIECE_ALT = {
   "Chocolate leather": [("own_cos_cream", "Lighter for warm days", ["own_af_white_tee"]), ("own_af_brown", "Also great here", ["own_sn_paolo"])],
   "Poker table": [("own_adidas_track_tan", "Other layers", ["own_polo_harrington", "own_navy_zip_knit", "own_brown_jacket_af"]), ("own_spezial_navy", "Warmer option (with the brown barn jacket)", ["own_samba_maroon"])],
   "Embroidered shirt & black": [("own_white_sneakers", "Also great here", ["own_spezial_cream"])],
+  "Burgundy fleece, all black": [("own_bass_larson_black", "If it rains", ["own_spezial_cream"], "Rubber soles and an off-white upper: the black stays sharp and the burgundy stripes pick up the fleece.")],
 }
 
 # "Add on top when it's cold" boxes for jacket-less outfits that get worn in cold weather (review of 13 Dec 2026).
@@ -975,6 +990,7 @@ NECK_WEAR = {
   "Black polo & pinstripe": ("On skin, inside the polo", "in the V of the Johnny collar, where the silver stands out against the black."),
   "Blue linen & pinstripe": ("Outside the tank, inside the shirt", "on the white tank, framed by the open collar."),
   "Brown linen & pinstripe": ("Outside the tank, inside the shirt", "on the white tank, framed by the open collar."),
+  "Burgundy fleece, all black": ("Outside the tee", "at the collar, at your usual 45 cm, framed by the open fleece."),
 }
 
 # other jackets to try on in the mirror (owned first; same colour family and warmth)
@@ -1156,6 +1172,10 @@ VIBE = {
   "Black polo & pinstripe": ("Classy", "Summer evening"),
   "Blue linen & pinstripe": ("In between", "Lunch / day out"),
   "Brown linen & pinstripe": ("In between", "Daytime"),
+  "Burgundy fleece & cream knit": ("Street", "Weekend"),
+  "Burgundy fleece & navy": ("Street", "Weekend"),
+  "Burgundy fleece & grey": ("In between", "Everyday / city"),
+  "Burgundy fleece, all black": ("In between", "Dinner / night out"),
 }
 
 OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists(os.path.join(HERE, "owned.json")) else {}
@@ -1163,7 +1183,7 @@ OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists
 SEASON_INFO = {
   "Suits & gala": ("Your suits", "Together for the gala and weddings, apart for dinners and weekends", "The Massimo Dutti anthracite double-breasted (blazer 48, trousers 40) with the pieces bought for the 19 Dec gala, and your navy Alfaiataria Lusitana wedding suit with the black double monks. Tap the small ties under the tie in #{The gala} and in the wedding look to switch between your ties; each one says when it works best."),
   "Hoodies": ("Your A&F Heritage hoodies", "Weekend street: heavy fleece, small script logo", "Washed blue and dark brown, oversized with a drop shoulder. Wear them over a tee so a line of white shows at the neck, with baggy jeans and sneakers; under the brown puffer or a jacket when it's cold."),
-  "Percival": ("Your Percival pieces", "Conrad quarter-zip, cream-check Hinsley, Ford harrington", "Boxy and cropped, with quiet details: the Conrad's tan script, the Hinsley's western pocket, the Ford's grid and patches. Let them be the interest and keep the rest simple: a line of white or cream at the neck, wide trousers, low sneakers. The Hinsley is cropped to the waistband, so wear it out, never tucked."),
+  "Percival": ("Your Percival pieces", "Conrad quarter-zip, cream-check Hinsley, Ford harrington, burgundy fleece", "Boxy and cropped, with quiet details: the Conrad's tan script, the Hinsley's western pocket, the Ford's grid and patches. Let them be the interest and keep the rest simple: a line of white or cream at the neck, wide trousers, low sneakers. The Hinsley is cropped to the waistband, so wear it out, never tucked. The burgundy fleece is the loud one: wear it over one quiet colour (cream, navy, grey or black) and leave the burgundy Sambas out, because two slightly different burgundies look like a near-miss. A thin red stripe, like the off-white Spezials', is enough."),
   "Loafers": ("Your black Weejuns", "Classy casual: the penny loafer with jeans", "Your Bass Weejuns outside the suit. Let the trousers break softly on the shoe, wear dark socks (invisible ones in summer), match the belt to the shoes or skip it, and keep them for dry days."),
   "Special occasions": ("For a special day", "Dinners, dates and events", "The looks you dress up for: a proper dinner, a date, a celebration, poker night. Everyday looks live in their season above, even the ones built around a standout piece."),
   "Spring": ("March – May", "Mornings 7–10 °C, afternoons 16–22 °C", "Showers are common (about 110–120 mm a month), so bring a light jacket you can take off."),

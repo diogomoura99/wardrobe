@@ -876,5 +876,13 @@
   "url": "https://www.abercrombie.com/shop/eu/p/heritage-heavyweight-logo-popover-hoodie-63915841",
   "image_url": "https://img.abercrombie.com/is/image/anf/KIC_122-26002-01720-420_prod1?policy=product-large",
   "match": "exact"
+ },
+ "own_percival_fleece": {
+  "brand": "Percival",
+  "name": "Wool Fleece Jacket",
+  "colour": "Burgundy (merlot) deep-pile wool borg, tonal nylon chest pocket, red cuff trims, size M",
+  "url": "https://www.percivalclo.com/products/fleece-jacket-wool-burgundy",
+  "image_url": "https://cdn.shopify.com/s/files/1/1479/8488/files/Fleece_Burgundy_W7A1600.jpg",
+  "match": "exact"
  }
 }
