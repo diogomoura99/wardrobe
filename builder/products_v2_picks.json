@@ -98,30 +98,18 @@
  {
   "role": "knit_grey_light",
   "rank": "primary",
-  "brand": "Zara",
-  "name": "Wool Blend Regular Fit Jumper (3920/025)",
-  "colour": "Grey marl (light heather grey)",
-  "price_eur": 39.95,
-  "url": "https://www.zara.com/pt/en/wool-blend-regular-fit-jumper-p03920025.html?v1=587345371",
-  "image_url": "https://static.zara.net/assets/public/86a2/02c2/851243af9de4/3097de21ebd2/03920025803-e1/03920025803-e1.jpg?w=750",
-  "fit_note": "80% wool, 20% polyamide. The light grey of your pin 08: 74 on a 0–100 lightness scale, against about 70 for the pin's knit and 46 for your YMC. Take M: 59 cm across the chest and 67 cm long, almost your YMC in M (57 × 68); L is 62 × 69. M, L and XL in stock on 17 Dec. A soft marl, a little less fuzzy than the pin.",
-  "verified": true
- },
- {
-  "role": "knit_grey_light",
-  "rank": "alt",
   "brand": "Abercrombie & Fitch",
   "name": "100% Merino Wool Crew Sweater",
   "colour": "Gray (light heather)",
   "price_eur": 75,
   "url": "https://www.abercrombie.com/shop/eu/p/100-merino-wool-crew-sweater-63830819",
   "image_url": "https://img.abercrombie.com/is/image/anf/KIC_120-6273-00814-110_prod1?policy=product-large",
-  "fit_note": "100% merino, €60 with myA&F. The same light grey (73 on the lightness scale), but smooth and flat rather than fuzzy, with a navy neck tape. Take M like your other A&F knits; choose Gray on the page.",
+  "fit_note": "100% merino, €75 (€60 with myA&F). Light heather grey: 73 on a 0–100 lightness scale, against about 70 for the pin's knit and 46 for your YMC. Smooth and flat rather than fuzzy, plain crew neck, with a navy tape inside the neck. Take M like your other A&F knits; choose Gray on the page.",
   "verified": true
  },
  {
   "role": "knit_grey_light",
-  "rank": "alt2",
+  "rank": "alt",
   "brand": "Drake's",
   "name": "Light Grey Brushed Shetland Crew Neck Jumper",
   "colour": "Light grey",

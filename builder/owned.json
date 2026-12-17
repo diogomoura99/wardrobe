@@ -938,5 +938,14 @@
   "url": "https://www.zara.com/pt/en/regular-fit-leather-jacket-with-pockets-p05388403.html?v1=584591523",
   "image_url": "https://static.zara.net/assets/public/1378/426d/bef049a48dfc/0130324901c9/05388403724-e1/05388403724-e1.jpg?w=750",
   "match": "exact"
+ },
+ "own_cap_ald": {
+  "brand": "Aimé Leon Dore × New Era",
+  "name": "Yankees Ballpark Hat",
+  "colour": "Navy, white NY",
+  "size": "One size (strap)",
+  "url": "https://eu.aimeleondore.com/products/ald-new-era-yankees-ballpark-hat-16",
+  "image_url": "https://cdn.shopify.com/s/files/1/0429/8555/4069/files/AimeLeonDore67bcf4dd2e93c567bcf4dd2ec1c.4935287467bcf4dd2ec1c_a9519b10-6398-43fb-b4c4-897690e1150f.jpg?v=1756317233",
+  "match": "exact"
  }
 }
