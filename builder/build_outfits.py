@@ -53,7 +53,6 @@ ROLE_INFO = {
     "shoe_tokuten_pink": ("Shoes", "Black & pink Onitsuka Tokuten"),
     "shoe_daze_runner": ("Shoes", "Axel Arigato Daze runner"),
     "shoe_diadora_cord": ("Shoes", "Navy corduroy Diadora Equipe"),
-    "knit_grey_light": ("Knitwear & tops", "Light grey crew jumper"),
 }
 ALIAS = {}
 BLOCK_BRANDS_SHOES = ("Filling Pieces",)
@@ -123,6 +122,7 @@ OWNED = {
     "own_cos_polo_ivory": ("Knitwear & tops", "Your COS ivory brushed-wool polo"),
     "own_zara_polo_taupe": ("Knitwear & tops", "Your Zara grey-brown wool polo"),
     "own_zara_alpaca_sand": ("Knitwear & tops", "Your Zara oatmeal alpaca crew"),
+    "own_mango_grey_crew": ("Knitwear & tops", "Your Mango light grey wool crew"),
     "own_zara_leather_washed": ("Outerwear", "Your Zara washed brown leather jacket"),
     "own_af_cream": ("Trousers", "Your cream baggy jeans"),
     "own_lightwash": ("Trousers", "Your light-wash baggy jeans"),
@@ -706,8 +706,8 @@ OUTFITS = [
    "Pin 33 puts a puffer over a black sweatshirt and white jeans; for autumn the washed leather takes the puffer's place. The black crew makes the jacket look lighter, the cream jeans and off-white Spezials keep the bottom half bright, and their gum soles pick up the brown. Nothing at the neck.",
    ["own_zara_leather_washed", "own_af_crew_black", "own_af_cream", "own_spezial_cream", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
   ("Autumn", "Light grey, stone & washed leather", "New: your pin 08 in a lighter grey, with the Zara jacket on top",
-   "The light grey jumper the pin really has (your YMC is a shade darker), with the washed Zara leather on top: grey, stone and soft brown, all muted. Tuck the jumper loosely at the front so the belt shows; the black Premiatas are the pin's black shoes.",
-   ["own_zara_leather_washed", "knit_grey_light", "cord_stone", "shoe_premiata_allblack", "own_morjas_croc_belt", "own_watch", "own_cuban_bracelet"]),
+   "Your Mango light grey crew, the shade the pin really has (your YMC is a shade darker), with the washed Zara leather on top: grey, stone and soft brown, all muted. Tuck the jumper loosely at the front so the belt shows; the black Premiatas are the pin's black shoes.",
+   ["own_zara_leather_washed", "own_mango_grey_crew", "cord_stone", "shoe_premiata_allblack", "own_morjas_croc_belt", "own_watch", "own_cuban_bracelet"]),
   ("Hoodies", "Washed leather & blue hoodie", "New: the Zara jacket with your washed-blue hood showing",
    "A hood out of a brown leather jacket, like your grey-hoodie pick, but in washed blue: blue and soft brown are a classic pair. Cream jeans keep it light and the burgundy Sambas add the warm accent.",
    ["own_zara_leather_washed", "own_af_hoodie_blue", "own_af_cream", "own_samba_maroon", "own_watch", "own_cuban_bracelet"]),
