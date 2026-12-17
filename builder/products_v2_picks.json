@@ -1,0 +1,74 @@
+[
+ {
+  "role": "jacket_leather_brown",
+  "rank": "primary",
+  "brand": "Massimo Dutti",
+  "name": "Nappa Leather Bomber Jacket with Elastic Waist (3456/475)",
+  "colour": "Brown, hand-rubbed dark chocolate",
+  "price_eur": 299,
+  "url": "https://www.massimodutti.com/pt/en/nappa-leather-bomber-jacket-with-elastic-waist-l03456475",
+  "image_url": "https://static.massimodutti.net/assets/public/d1ee/6bc3/edd847dcb4d1/8a4ae2516136/03456475700-o1/03456475700-o1.jpg",
+  "fit_note": "100% cow nappa, shirt collar, hidden zip, elastic waist, so it blouses like your black blouson. Take L: 126 cm chest, 54 cm shoulder, 65 cm long, the same chest as your black blouson in M (this bomber is cut smaller, M would be 6 cm narrower). Picked from the outfit options on 17 Dec.",
+  "verified": true
+ },
+ {
+  "role": "hoodie_grey",
+  "rank": "primary",
+  "brand": "Abercrombie & Fitch",
+  "name": "Heritage Heavyweight Logo Popover Hoodie",
+  "colour": "Heather grey, small burgundy script",
+  "price_eur": 75,
+  "url": "https://www.abercrombie.com/shop/eu/p/heritage-heavyweight-logo-popover-hoodie-63915841",
+  "image_url": "https://img.abercrombie.com/is/image/anf/KIC_122-26004-01722-110_prod1?policy=product-large",
+  "fit_note": "The same Heritage model as your blue and brown hoodies: 480 g/m² fleece, oversized, drop shoulder. Take M. €60 with myA&F. In stock in M on 17 Dec, marked 'Almost gone'.",
+  "verified": true
+ },
+ {
+  "role": "sweat_black",
+  "rank": "primary",
+  "brand": "Abercrombie & Fitch",
+  "name": "Heritage Heavyweight Logo Crew Sweatshirt",
+  "colour": "Black, small green script",
+  "price_eur": 65,
+  "url": "https://www.abercrombie.com/shop/eu/p/heritage-heavyweight-logo-crew-sweatshirt-63691320",
+  "image_url": "https://img.abercrombie.com/is/image/anf/KIC_122-6666-01662-900_prod1?policy=product-large",
+  "fit_note": "The Heritage heavyweight cut of your hoodies, as a crew. Take M. A&F has no logo-free black crew this season; the script barely shows on black. €52 with myA&F. In stock in M on 17 Dec, marked 'Almost gone'.",
+  "verified": true
+ },
+ {
+  "role": "knit_polo_ivory",
+  "rank": "primary",
+  "brand": "COS",
+  "name": "Brushed-Wool Polo Shirt",
+  "colour": "Ivory",
+  "price_eur": 89,
+  "url": "https://www.cos.com/en-eu/men/menswear/knitwear/jumpers/product/brushed-wool-polo-shirt-ivory-1302327004",
+  "image_url": "https://media.cos.com/assets/001/10/98/1098ca5fc667e3d5f377b3d0373796ef7e300ac7_xxl-1.jpg",
+  "fit_note": "Merino with a little yak, brushed, relaxed fit (60% wool, 10% yak, 28% recycled polyamide, 2% elastane). Take M: 65 cm back length; L would be about 67–68 cm, past your limit. Warm ivory: pair it with creams, not bright white.",
+  "verified": true
+ },
+ {
+  "role": "knit_polo_taupe",
+  "rank": "primary",
+  "brand": "Zara",
+  "name": "100% Wool Knit Polo",
+  "colour": "Brown / Taupe (grey-brown heather)",
+  "price_eur": 49.95,
+  "url": "https://www.zara.com/pt/en/100-wool-knit-polo-shirt-p04696320.html",
+  "image_url": "https://static.zara.net/assets/public/a358/c10e/dc4348218af4/5af53ebb7bce/04696320737-e1/04696320737-e1.jpg?w=750",
+  "fit_note": "100% wool, made in China. Take L: 58 cm across, 66 cm long (M is 57 cm, just under your window). Pick 'Brown / Taupe' on the page. L was low on stock on 17 Dec.",
+  "verified": true
+ },
+ {
+  "role": "knit_alpaca_oat",
+  "rank": "primary",
+  "brand": "Zara",
+  "name": "Alpaca Blend Regular Fit Jumper",
+  "colour": "Sand (oatmeal)",
+  "price_eur": 59.95,
+  "url": "https://www.zara.com/pt/en/alpaca-blend-regular-fit-jumper-p02129305.html?v1=576273300",
+  "image_url": "https://static.zara.net/assets/public/39f3/8f8d/af4743019651/ddb20ac10dd7/02129305711-e1/02129305711-e1.jpg?ts=1793872615808&w=750",
+  "fit_note": "75% alpaca, 25% polyamide, made in Spain. Fuzzy, dropped shoulder. Take M: 60 cm armpit to armpit, 65 cm long. Pick 'Sand' on the page: a little rosier than the oatmeal in your pins.",
+  "verified": true
+ }
+]

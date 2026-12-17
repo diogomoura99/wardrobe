@@ -36,7 +36,12 @@ ROLE_INFO = {
     "jacket_wool_blouson": ("Outerwear", "Dark brown wool blouson"),
     "shoe_premiata_allblack": ("Shoes", "Black Premiata Bonnie"),
     "knit_black_textured": ("Knitwear & tops", "Black textured knit"),
-    "jacket_leather_brown": ("Outerwear", "Chocolate nappa leather jacket"),
+    "jacket_leather_brown": ("Outerwear", "Chocolate nappa leather bomber"),
+    "hoodie_grey": ("Knitwear & tops", "Heather grey hoodie"),
+    "sweat_black": ("Knitwear & tops", "Black sweatshirt"),
+    "knit_polo_ivory": ("Knitwear & tops", "Ivory brushed-wool polo"),
+    "knit_polo_taupe": ("Knitwear & tops", "Grey-brown wool polo"),
+    "knit_alpaca_oat": ("Knitwear & tops", "Oatmeal alpaca crew"),
     "knit_cashmere_brown": ("Knitwear & tops", "Brown cashmere crew"),
     "trouser_wool_brown": ("Trousers", "Dark brown wool wide-leg trousers"),
     "shoe_premiata_browntonal": ("Shoes", "Dark brown tonal Premiata"),
@@ -651,6 +656,40 @@ OUTFITS = [
   ("Percival", "Burgundy fleece, white tee & black jeans", "New: the night version, white tee and black baggy jeans",
    "For evenings: your favourite Black leather, white tee & jeans, with the fleece instead of the leather. A white tee and black baggy jeans are the cleanest base you own, so the wine is the only colour. Pinterest's darker burgundy-jacket looks are built the same way, with a white top and black or charcoal wide jeans. The white Premiatas repeat the tee, following your rule of light shoes with black trousers. The figaro sits at the collar, and the Rolex is there for dinner.",
    ["own_percival_fleece", "own_af_white_tee", "own_af_black_jeans", "own_white_sneakers", "own_ix_figaro", "own_watch"]),
+  # --- picked from the outfit options v2 on 17 Dec 2026 ---
+  ("Autumn", "Brown leather & white tee", "New: your pick from the options, brown leather, white tee, light baggy jeans, navy cap",
+   "Your favourite black-blouson formula, in brown. The burgundy Sambas pick up the leather's red-brown and the navy cap repeats the denim.",
+   ["jacket_leather_brown", "own_af_white_tee", "own_lightwash", "own_samba_maroon", "cap_ald_yankees", "own_ix_figaro"]),
+  ("Autumn", "Brown leather & navy zip", "New: your pick, worn brown leather over navy with cream jeans and a cream cap",
+   "Your Percival Conrad quarter-zip under the brown leather. Navy, brown and cream with no black, and your A&F western cap repeats the cream jeans. Only the jacket is new.",
+   ["jacket_leather_brown", "own_conrad_navy", "own_af_cream", "own_premiata", "own_cap_western", "own_cuban_bracelet"]),
+  ("Autumn", "Brown polo & grey denim", "New: your pin 03, brown knit polo, grey jeans, brown suede sneakers",
+   "Your Levi's grey 578s and brown suede Premiatas are already the pin. The polo is Zara's 100% wool in a quiet grey-brown, a little lighter and greyer than the pin's coffee brown, with nothing orange.",
+   ["knit_polo_taupe", "own_levis_grey", "own_premiata", "own_watch", "own_cuban_bracelet"]),
+  ("Autumn", "Brown polo & light denim", "New: your pick, a white tee under a knit polo with light jeans",
+   "A line of white tee at the neck and pale denim. Your off-white Spezials keep it light, and the chain sits in the open collar.",
+   ["knit_polo_taupe", "own_af_white_tee", "own_lightwash", "own_spezial_cream", "own_ix_figaro", "own_sunnies_jaconelli"]),
+  ("Autumn", "Oatmeal knit & chocolate", "New: your pin 09, oatmeal knit, dark brown trousers, burgundy Sambas, white socks",
+   "Your A&F dark brown pleated trousers and burgundy Sambas are the pin; only the fuzzy oatmeal crew is new. White socks, like the pin.",
+   ["knit_alpaca_oat", "own_af_brown", "own_samba_maroon", "own_watch", "own_cuban_bracelet"]),
+  ("Autumn", "Oatmeal knit & black", "New: your pin 12, the same oatmeal knit with black trousers",
+   "Light top, black trousers, white shoes, with a line of white tee at the hem like the pin. One knit, two of your pins.",
+   ["knit_alpaca_oat", "own_af_white_tee", "own_af_black_pleated", "own_white_sneakers", "own_watch", "own_cuban_bracelet"]),
+  ("Winter", "Brown puffer & black crew", "New: your pin 33 (saved twice), a puffer over a black sweatshirt with white jeans",
+   "Your dark brown AirCloud stands in for the pin's taupe puffer. The black crew is the new piece: the dark block between the puffer and the cream jeans that makes the pin.",
+   ["own_aircloud_brown", "sweat_black", "own_af_cream", "own_white_sneakers", "own_sunnies_jaconelli", "own_watch"]),
+  ("Special Winter", "Black leather, ivory polo", "New: your pick, black leather over a cream knit polo, black jeans, black shoes",
+   "The warm ivory polo sits between the leather and the black jeans, and sleek black Premiatas replace white sneakers. Dressier than your white-tee version: one for dinners.",
+   ["own_md_leather", "knit_polo_ivory", "own_af_black_jeans", "shoe_premiata_allblack", "own_watch", "own_cuban_bracelet"]),
+  ("Hoodies", "Brown leather, grey hoodie", "New: your pick, brown leather with a grey hood showing and wide jeans",
+   "The grey hood breaks up the dark leather. Mid-blue jeans and your light-blue Spezials keep it cool and street.",
+   ["jacket_leather_brown", "hoodie_grey", "own_midwash", "own_gazelle", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
+  ("Hoodies", "Black leather, grey hoodie", "New: your pick, black leather with a grey hood and black jeans",
+   "The heather grey hood softens the leather and works under all your jackets. Black jeans and your white Premiatas keep it clean.",
+   ["own_md_leather", "hoodie_grey", "own_af_black_jeans", "own_white_sneakers", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
+  ("Hoodies", "Harrington & grey hoodie", "New: your pick, a navy jacket, grey hood, light jeans and a navy cap",
+   "Your Polo Ralph Lauren harrington over the grey hoodie. Navy, grey and light denim with your brown Premiatas, and no black.",
+   ["own_polo_harrington", "hoodie_grey", "own_lightwash", "own_premiata", "cap_ald_yankees", "own_watch"]),
 ]
 
 # tie selector: (tie, when, why). The first tie is the one in the outfit; tap another to swap it in.
@@ -806,6 +845,15 @@ PIECE_ALT = {
 # then a milder or a warmer alternative. Summer and linen looks, and the suits, are left out on purpose.
 COLD_LABEL = "Add on top when it's cold"
 COLD_ALT = {
+  # picked from the outfit options v2 (17 Dec)
+  "Brown polo & grey denim": ("knit_polo_taupe", ["own_cos_waxed", "own_check_jacket", "own_aircloud_brown"],
+    "COS: its chocolate collar repeats the polo and the Premiatas. Check: navy and brown, smarter for drinks. AirCloud: the coldest days, brown over grey."),
+  "Brown polo & light denim": ("knit_polo_taupe", ["own_brown_jacket_af", "own_cos_waxed", "own_ford_garage"],
+    "Barn jacket: brown over grey-brown with light denim, the classic workwear pairing. COS: its chocolate collar repeats the polo. Ford: warmer, navy against the brown."),
+  "Oatmeal knit & chocolate": ("knit_alpaca_oat", ["own_brown_jacket_af", "own_cos_waxed", "own_aircloud_brown"],
+    "Barn jacket: brown over oatmeal, tonal with the trousers. COS: its chocolate collar repeats the trousers. AirCloud: the coldest days."),
+  "Oatmeal knit & black": ("knit_alpaca_oat", ["own_md_leather", "own_black_puffer"],
+    "Black leather: it repeats the black trousers and frames the light knit. Black puffer: the coldest days."),
   # Autumn
   "Knit & jeans": ("own_cos_cream", ["own_cos_waxed", "own_ford_garage", "own_aircloud_brown"],
     "COS: already a look over this knit with the burgundy Sambas (Waxed & cream cord). Ford: its navy picks up the cap and its red patch the Sambas. AirCloud: the coldest days (Tonal brown uses this knit)."),
@@ -924,6 +972,8 @@ for _n, _why in COLD_WHY.items():
 # how to wear the necklaces in each outfit: (where, detail), shown under the chain / pendant tile
 NECKLACES = ("own_ix_figaro", "own_sd_pendant")
 NECK_WEAR = {
+  "Brown leather & white tee": ("Outside the tee", "at the collar, at your usual 45 cm, framed by the open leather jacket."),
+  "Brown polo & light denim": ("Outside the tee, in the open collar", "framed by the polo's open placket, like the pin."),
   "Black leather, jeans & loafers": ("Outside the tee", "at the collar, at your usual 45 cm, framed by the open blouson."),
   "Stone cord over black": ("Outside the tee", "at the collar, at your usual 45 cm; silver shows best on the black tee."),
   "Black camp & white linen": ("On skin, in the open collar", "framed by the open camp collar."),
@@ -1029,6 +1079,17 @@ OUTER_ALT = {
 }
 
 VIBE = {
+  "Brown leather & white tee": ("Street", "Everyday / city"),
+  "Brown leather & navy zip": ("Street", "Weekend"),
+  "Brown polo & grey denim": ("Classy", "Weekend / lunch"),
+  "Brown polo & light denim": ("Street", "Everyday / city"),
+  "Oatmeal knit & chocolate": ("Street", "Weekend"),
+  "Oatmeal knit & black": ("Classy", "Weekend / lunch"),
+  "Brown puffer & black crew": ("Street", "Everyday / city"),
+  "Black leather, ivory polo": ("Classy", "Dinner / night out"),
+  "Brown leather, grey hoodie": ("Street", "Weekend"),
+  "Black leather, grey hoodie": ("Street", "Everyday / city"),
+  "Harrington & grey hoodie": ("Street", "Weekend"),
   "Grey harrington, all black": ("Classy", "Dinner / night out"),
   "Grid check & stone": ("Street", "Everyday / city"),
   "Blue check & chocolate": ("In between", "Weekend / lunch"),
@@ -1190,7 +1251,7 @@ OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists
 
 SEASON_INFO = {
   "Suits & gala": ("Your suits", "Together for the gala and weddings, apart for dinners and weekends", "The Massimo Dutti anthracite double-breasted (blazer 48, trousers 40) with the pieces bought for the 19 Dec gala, and your navy Alfaiataria Lusitana wedding suit with the black double monks. Tap the small ties under the tie in #{The gala} and in the wedding look to switch between your ties; each one says when it works best."),
-  "Hoodies": ("Your A&F Heritage hoodies", "Weekend street: heavy fleece, small script logo", "Washed blue and dark brown, oversized with a drop shoulder. Wear them over a tee so a line of white shows at the neck, with baggy jeans and sneakers; under the brown puffer or a jacket when it's cold."),
+  "Hoodies": ("Your A&F Heritage hoodies", "Weekend street: heavy fleece, small script logo", "Washed blue and dark brown, plus the heather grey one to buy, all oversized with a drop shoulder. Wear them over a tee so a line of white shows at the neck, with baggy jeans and sneakers; under the brown puffer or a jacket when it's cold."),
   "Percival": ("Your Percival pieces", "Conrad quarter-zip, cream-check Hinsley, Ford harrington, burgundy fleece", "Boxy and cropped, with quiet details: the Conrad's tan script, the Hinsley's western pocket, the Ford's grid and patches. Let them be the interest and keep the rest simple: a line of white or cream at the neck, wide trousers, low sneakers. The Hinsley is cropped to the waistband, so wear it out, never tucked. The burgundy fleece is the loud one, so what goes under it stays quiet: white, cream, light grey or soft blue on top, and denim, cream or black below. Your burgundy Sambas are the same wine one shade lighter, so they can repeat it at your feet."),
   "Loafers": ("Your black Weejuns", "Classy casual: the penny loafer with jeans", "Your Bass Weejuns outside the suit. Let the trousers break softly on the shoe, wear dark socks (invisible ones in summer), match the belt to the shoes or skip it, and keep them for dry days."),
   "Special occasions": ("For a special day", "Dinners, dates and events", "The looks you dress up for: a proper dinner, a date, a celebration, poker night. Everyday looks live in their season above, even the ones built around a standout piece."),

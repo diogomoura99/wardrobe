@@ -428,7 +428,47 @@
   "brand": "Abercrombie & Fitch",
   "item": "Heritage Heavyweight Logo Popover Hoodie (washed blue, dark brown)",
   "size": "M",
-  "status": "To check",
-  "notes": "Ordered 23 Nov (Black Friday, €42.08 each). Oversized with a drop shoulder; A&F's 6'1\" model wears M. Delivered 2 Dec."
+  "status": "Confirmed",
+  "notes": "You like the fit (14 Dec): oversized with a drop shoulder; A&F's 6'1\" model wears M. Ordered 23 Nov (Black Friday), delivered 2 Dec."
+ },
+ {
+  "cat": "Jackets",
+  "brand": "Massimo Dutti",
+  "item": "Nappa leather bomber with elastic waist (brown, 3456/475)",
+  "size": "L",
+  "status": "Predicted",
+  "notes": "126 cm chest, 54 cm shoulder, 65 cm long: the same chest as your black blouson in M. This bomber is cut smaller, so its M would be 6 cm narrower."
+ },
+ {
+  "cat": "Tops & knits",
+  "brand": "Abercrombie & Fitch",
+  "item": "Heritage Heavyweight hoodie (heather grey) and Logo Crew (black)",
+  "size": "M",
+  "status": "Predicted",
+  "notes": "The same Heritage block as your blue and brown hoodies, which fit the way you like."
+ },
+ {
+  "cat": "Tops & knits",
+  "brand": "COS",
+  "item": "Brushed-wool polo (ivory)",
+  "size": "M",
+  "status": "Predicted",
+  "notes": "Relaxed fit, 65 cm back length in M. L would be about 67–68 cm long, past your limit. Your COS knit size depends on the cut: M for relaxed ones like the ladder-stitch, L for the boiled merino."
+ },
+ {
+  "cat": "Tops & knits",
+  "brand": "Zara",
+  "item": "100% wool knit polo (brown/taupe)",
+  "size": "L",
+  "status": "Predicted",
+  "notes": "L: 58 cm across, 66 cm long. M is 57 cm across, just under your window, so size up."
+ },
+ {
+  "cat": "Tops & knits",
+  "brand": "Zara",
+  "item": "Alpaca blend jumper (sand)",
+  "size": "M",
+  "status": "Predicted",
+  "notes": "60 cm armpit to armpit, 65 cm long, dropped shoulder."
  }
 ]
