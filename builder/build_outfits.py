@@ -679,7 +679,7 @@ OUTFITS = [
    "Light top, black trousers, white shoes, with a line of white tee at the hem like the pin. One knit, two of your pins.",
    ["own_zara_alpaca_sand", "own_af_white_tee", "own_af_black_pleated", "own_white_sneakers", "own_watch", "own_cuban_bracelet"]),
   ("Autumn", "Grey knit & stone cord", "New: your pin 08, a soft grey knit over wide stone cords",
-   "Your pin 08, with your own YMC grey knit: it's darker than the pin's and a crew rather than a high collar, but it has the same brushed softness, and grey over warm stone is what makes the look. The REELL cords are the wide five-pocket cord of your Levi's, in the pin's colour. Tuck the knit loosely at the front so the black belt shows; the black Premiatas are the pin's black shoes.",
+   "Your pin 08, with your own YMC grey knit: it's darker than the pin's and a crew rather than a high collar, but it has the same brushed softness, and grey over warm stone is what makes the look. The stone cords are Levi's 578 Baggy, the same wide five-pocket fit as your taupe pair, in the pin's colour. Tuck the knit loosely at the front so the black belt shows; the black Premiatas are the pin's black shoes.",
    ["own_ymc_grey", "cord_stone", "shoe_premiata_allblack", "own_morjas_croc_belt", "own_watch", "own_cuban_bracelet"]),
   ("Winter", "Brown puffer & black crew", "New: your pin 33 (saved twice), a puffer over a black sweatshirt with white jeans",
    "Your dark brown AirCloud stands in for the pin's taupe puffer. The black crew is the new piece: the dark block between the puffer and the cream jeans that makes the pin.",
