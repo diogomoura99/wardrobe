@@ -711,9 +711,21 @@ OUTFITS = [
   ("Hoodies", "Washed leather & blue hoodie", "New: the Zara jacket with your washed-blue hood showing",
    "A hood out of a brown leather jacket, like your grey-hoodie pick, but in washed blue: blue and soft brown are a classic pair. Cream jeans keep it light and the burgundy Sambas add the warm accent.",
    ["own_zara_leather_washed", "own_af_hoodie_blue", "own_af_cream", "own_samba_maroon", "own_watch", "own_cuban_bracelet"]),
-  ("Autumn", "Grey crew & ice denim", "New, from your December review: a grey crew with the tee hem showing and very light baggy jeans",
-   "Your YMC grey crew with a line of white tee at the hem and your lightest baggy jeans. The burgundy Sambas are the one warm accent.",
-   ["own_ymc_grey", "own_af_white_tee", "own_lightwash", "own_samba_maroon", "own_watch", "own_cuban_bracelet"]),
+  ("Autumn", "Grey crew & ice denim", "New, from your December review: a light grey crew with the tee hem showing, very light baggy jeans and a navy cap",
+   "Your Mango light grey crew, the pin's shade, with a line of white tee at the hem and your lightest baggy jeans: light and cool from top to bottom. The burgundy Sambas are the one warm accent, and the navy cap is the pin's cap: navy and burgundy, your favourite pair.",
+   ["own_mango_grey_crew", "own_af_white_tee", "own_lightwash", "own_samba_maroon", "own_cap_ald", "own_watch", "own_cuban_bracelet"]),
+  ("Loafers", "Light grey & dark denim", "New, for your Mango crew: light grey, a line of white tee, dark indigo jeans and black loafers",
+   "The pin, and the way Mango photographs this jumper: your light grey crew over a line of white tee, dark-rinse baggy jeans and the black Weejuns with dark socks. Grey and indigo are both cool, so the black loafers sharpen it without adding a colour.",
+   ["own_mango_grey_crew", "own_af_white_tee", "own_af_darkrinse", "own_bass_larson_black", "own_watch", "own_cuban_bracelet"]),
+  ("Autumn", "Light grey & navy pleats", "New, for your Mango crew: light grey over navy pleated wide-legs",
+   "Your light grey crew over the deep navy pleated wide-legs, like the pin. Both are cool and quiet, so the burgundy Sambas lift it, and the navy cap repeats the trousers.",
+   ["own_mango_grey_crew", "own_af_white_tee", "own_cos_navy_trouser", "own_samba_maroon", "own_cap_ald", "own_watch"]),
+  ("Winter", "Light grey, cream & navy scarf", "New, for your Mango crew: a flat lay of light grey, cream jeans and a navy scarf",
+   "The pin's flat lay with your pieces: light grey on cream jeans, with the navy check scarf as the one dark note. The tee at the hem is your cream one, not white, so nothing bright sits next to the cream jeans, and the off-white Spezials' gum soles keep the bottom half warm.",
+   ["own_mango_grey_crew", "own_af_tee_cream", "own_af_cream", "own_spezial_cream", "own_ld_scarf", "own_watch"]),
+  ("Autumn", "Light grey on black jeans", "New, for your Mango crew: light grey over black baggy jeans, with green trainers",
+   "The pin, down to your green Spezials: light grey over black baggy jeans, with green suede as the only colour. Lighter than your “Grey on black”: a paler grey, jeans instead of pleats, and green shoes instead of cream.",
+   ["own_mango_grey_crew", "own_af_white_tee", "own_af_black_jeans", "own_samba_green", "own_watch", "own_cuban_bracelet"]),
   ("Autumn", "Ivory polo & ice denim", "New, from your December review: an ivory knit polo, collar open, with very light jeans",
    "Your COS ivory polo with the collar open over very light jeans. The off-white Spezials keep everything pale, and the figaro sits in the open neck.",
    ["own_cos_polo_ivory", "own_lightwash", "own_spezial_cream", "own_watch", "own_ix_figaro", "own_cuban_bracelet"]),
@@ -841,6 +853,11 @@ INNER_ALT = {
 
 # other pieces worth showing under a specific tile: (piece, label, [options])
 PIECE_ALT = {
+  # 17 Dec: picked from the Mango crew outfits page
+  "Grey crew & ice denim": [("own_mango_grey_crew", "Darker grey", ["own_ymc_grey"], "Your YMC, a shade darker than the pin.")],
+  "Light grey & dark denim": [("own_bass_larson_black", "Street version", ["own_samba_maroon"], "Burgundy and indigo are a classic pair.")],
+  "Light grey & navy pleats": [("own_samba_maroon", "Calmer option", ["own_white_sneakers"], "White Premiatas keep it all cool.")],
+  "Light grey on black jeans": [("own_samba_green", "Calmer option", ["own_white_sneakers"], "Other light-grey-on-black pins wear it with white trainers.")],
   "Grey knit & stone cord": [("cord_stone", "Also great here", ["own_sn_paolo"])],
   "The gala": [("own_bass_larson_black", "Dressier shoe", ["own_black_double_monk"])],
   "Black leather, jeans & loafers": [("own_midwash", "Sharper, more contrast", ["own_lightwash"])],
@@ -916,8 +933,16 @@ PIECE_ALT = {
 COLD_LABEL = "Add on top when it's cold"
 COLD_ALT = {
   # picked from the December wardrobe review (17 Dec)
-  "Grey crew & ice denim": ("own_ymc_grey", ["own_zara_leather_washed", "own_polo_harrington", "own_aircloud_brown"],
+  "Grey crew & ice denim": ("own_mango_grey_crew", ["own_zara_leather_washed", "own_polo_harrington", "own_aircloud_brown"],
     "Washed leather: soft brown over grey, the warmest match. Harrington: navy, grey and pale denim, all cool. AirCloud: the coldest days."),
+  "Light grey & dark denim": ("own_mango_grey_crew", ["own_md_leather", "own_black_puffer"],
+    "Black leather: repeats the loafers, for the evening. Black puffer: the coldest days."),
+  "Light grey & navy pleats": ("own_mango_grey_crew", ["own_polo_harrington", "own_zara_leather_washed"],
+    "Harrington: navy over grey, tonal with the trousers. Washed leather: soft brown warms up the navy."),
+  "Light grey, cream & navy scarf": ("own_mango_grey_crew", ["own_zara_leather_washed", "own_aircloud_brown"],
+    "Washed leather: soft brown over grey and cream. AirCloud: the coldest days."),
+  "Light grey on black jeans": ("own_mango_grey_crew", ["own_md_leather", "own_black_puffer"],
+    "Black leather: repeats the jeans. Black puffer: the coldest days."),
   "Ivory polo & ice denim": ("own_cos_polo_ivory", ["own_zara_leather_washed", "own_polo_harrington", "own_aircloud_brown"],
     "Washed leather: brown over ivory, warm and soft. Harrington: navy keeps the pale look crisp. AirCloud: the coldest days."),
   "Brown polo & cream": ("own_zara_polo_taupe", ["own_md_leather", "own_cos_waxed"],
@@ -1347,6 +1372,10 @@ VIBE = {
   "Light grey, stone & washed leather": ("In between", "Weekend / lunch"),
   "Washed leather & blue hoodie": ("Street", "Weekend"),
   "Grey crew & ice denim": ("Street", "Everyday / city"),
+  "Light grey & dark denim": ("In between", "Weekend / lunch"),
+  "Light grey & navy pleats": ("In between", "Everyday / city"),
+  "Light grey, cream & navy scarf": ("In between", "Weekend"),
+  "Light grey on black jeans": ("Street", "Everyday / city"),
   "Ivory polo & ice denim": ("In between", "Weekend / lunch"),
   "Brown polo & cream": ("Classy", "Lunch / dinner"),
   "Brown polo & khaki": ("In between", "Everyday / city"),
@@ -1368,7 +1397,7 @@ OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists
 
 # the pin each outfit is based on (his board, the December review, the December outfit options): name -> [{pin, img, src, n}]
 PIN_REFS = json.load(open(os.path.join(HERE, "pin_refs.json"))) if os.path.exists(os.path.join(HERE, "pin_refs.json")) else {}
-PIN_CAP = {"board": "Your pin {n:02d}, from your Pinterest board", "review": "A pin from your December wardrobe review", "v2": "A pin from your December outfit options"}
+PIN_CAP = {"board": "Your pin {n:02d}, from your Pinterest board", "review": "A pin from your December wardrobe review", "v2": "A pin from your December outfit options", "mango": "A pin from your Mango crew outfit options"}
 
 def pin_buttons(name):
     out = ""
