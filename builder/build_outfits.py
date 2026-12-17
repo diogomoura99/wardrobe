@@ -1366,6 +1366,20 @@ VIBE = {
 
 OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists(os.path.join(HERE, "owned.json")) else {}
 
+# the pin each outfit is based on (his board, the December review, the December outfit options): name -> [{pin, img, src, n}]
+PIN_REFS = json.load(open(os.path.join(HERE, "pin_refs.json"))) if os.path.exists(os.path.join(HERE, "pin_refs.json")) else {}
+PIN_CAP = {"board": "Your pin {n:02d}, from your Pinterest board", "review": "A pin from your December wardrobe review", "v2": "A pin from your December outfit options"}
+
+def pin_buttons(name):
+    out = ""
+    for p in PIN_REFS.get(name, []):
+        big = p["img"]
+        thumb = re.sub(r"/(736x|originals|564x)/", "/236x/", big)
+        cap = PIN_CAP.get(p.get("src"), "The pin this outfit is based on").format(n=p.get("n") or 0)
+        out += (f' <button class="pinbtn" type="button" data-img="{e(big)}" data-pin="https://www.pinterest.com/pin/{e(p["pin"])}/" data-cap="{e(cap)}" aria-label="See the pin this outfit is based on">'
+                f'<img src="{e(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer"><span>See the pin</span></button>')
+    return out
+
 SEASON_INFO = {
   "Suits & gala": ("Your suits", "Together for the gala and weddings, apart for dinners and weekends", "The Massimo Dutti anthracite double-breasted (blazer 48, trousers 40) with the pieces bought for the 19 Dec gala, and your navy Alfaiataria Lusitana wedding suit with the black double monks. Tap the small ties under the tie in #{The gala} and in the wedding look to switch between your ties; each one says when it works best."),
   "Hoodies": ("Your A&F Heritage hoodies", "Weekend street: heavy fleece, small script logo", "Washed blue, dark brown and heather grey, all oversized with a drop shoulder. Wear them over a tee so a line of white shows at the neck, with baggy jeans and sneakers; under the brown puffer or a jacket when it's cold."),
@@ -1619,7 +1633,7 @@ def build():
             vibe, occ = VIBE.get(name, ("In between", "Everyday"))
             vcls = {"Street": "v-street", "In between": "v-mid", "Classy": "v-classy"}[vibe]
             cards.append(f'''<article id="o{n}" class="card{' hero' if hero else ''}" data-name="{e(name)}" data-vibe="{vcls}" data-ready="{'yes' if n_all and n_own == n_all else ('one' if n_all - n_own == 1 else 'no')}">{'<div class="herotag">Your reference look</div>' if hero else ''}<header><span class="num">{n:02d}</span><div><h3>{e(name)}</h3>
-<p class="inspo"><span class="vchip {vcls}">{e(vibe)}</span>{('<span class="ochip">' + e(season.split(" ", 1)[1]) + '</span>') if season.startswith("Special ") else ""}<span class="ochip">{e(occ)}</span>{e(numref(inspo))}</p></div><span class="tots"><button class="fav" type="button" aria-pressed="false" aria-label="Save to favourites">☆ Favourite</button><button class="cmp" type="button" aria-pressed="false" aria-label="Add to compare">＋ Compare</button><span class="ownchip">You own {n_own} of {n_all}</span><span class="tot">{("New pieces: " + money(total)) if total else "All pieces you own"}</span></span></header>
+<p class="inspo"><span class="vchip {vcls}">{e(vibe)}</span>{('<span class="ochip">' + e(season.split(" ", 1)[1]) + '</span>') if season.startswith("Special ") else ""}<span class="ochip">{e(occ)}</span>{e(numref(inspo))}{pin_buttons(name)}</p></div><span class="tots"><button class="fav" type="button" aria-pressed="false" aria-label="Save to favourites">☆ Favourite</button><button class="cmp" type="button" aria-pressed="false" aria-label="Add to compare">＋ Compare</button><span class="ownchip">You own {n_own} of {n_all}</span><span class="tot">{("New pieces: " + money(total)) if total else "All pieces you own"}</span></span></header>
 <p class="note">{e(numref(note))}{LAYER_NOTE if "own_ix_figaro" in pieces and "own_sd_pendant" in pieces else ""}</p><div class="tiles">{tiles}</div></article>''')
         si = SEASON_INFO.get(s)
         info = f'<div class="season"><span class="months">{e(si[0])}</span><span class="temps">{"" if s in ("Special occasions", "Suits & gala", "Loafers", "Hoodies", "Percival") else "Braga: "}{e(si[1])}</span><span class="tip">{e(numref(si[2]))}</span></div>' if si else ""
@@ -1869,6 +1883,14 @@ h2{{font-size:24px;font-weight:600;margin:36px 0 14px}}
 .num{{font-weight:700;color:var(--accent);font-size:18px;min-width:28px}}
 .card h3{{margin:0;font-size:19px;font-weight:600}}
 .inspo{{margin:2px 0 0;font-size:13px;color:var(--muted)}}
+.pinbtn{{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;margin:2px 0 2px 8px;padding:2px 10px 2px 2px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-size:12px;line-height:1;color:var(--text);cursor:pointer}} .pinbtn:hover{{border-color:#c9c3b5}}
+.pinbtn img{{width:24px;height:30px;object-fit:cover;border-radius:999px;display:block}}
+#pinbox{{position:fixed;inset:0;z-index:90;background:rgba(20,18,15,.84);display:flex;align-items:center;justify-content:center;padding:16px}} #pinbox[hidden]{{display:none}}
+#pinbox .pb-in{{position:relative;width:min(520px,100%);display:flex;flex-direction:column;gap:10px}}
+#pinbox img{{width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:12px}}
+#pinbox .pb-bar{{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;color:#fff;font-size:14px}} #pinbox .pb-cap{{flex:1 1 180px}} #pinbox a{{color:#fff;white-space:nowrap}}
+@media (max-width:700px){{.wtable{{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}}}
+#pinbox .pb-x{{position:absolute;top:8px;right:8px;border:0;background:rgba(0,0,0,.55);color:#fff;border-radius:999px;width:36px;height:36px;font-size:16px;cursor:pointer}}
 .tot{{margin-left:auto;font-size:13px;background:var(--chip);border-radius:999px;padding:3px 10px;white-space:nowrap}}
 .note{{margin:10px 0 14px}}
 .tiles{{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}}
@@ -2031,6 +2053,7 @@ nav a.navinspo{{background:#efe7f6;color:#5b3f86}}
 {sale_section}
 <p class="foot">Prices and stock were checked on 6 October 2026 and can change. Sizing and fit vary by brand, so check each shop's size guide. Tiles marked "You have this" are things you already own. A green outline means a photo of your piece (or the closest match); striped tiles are pieces without a photo yet.</p>
 </div>
+<div id="pinbox" hidden role="dialog" aria-modal="true" aria-label="The pin this outfit is based on"><div class="pb-in"><img id="pbimg" alt="Pinterest look this outfit is based on" referrerpolicy="no-referrer"><div class="pb-bar"><span class="pb-cap" id="pbcap"></span><a id="pblink" href="#" target="_blank" rel="noopener">Open on Pinterest ↗</a><button type="button" class="pb-x" id="pbx" aria-label="Close">✕</button></div></div></div>
 <div id="cmptray" hidden><div class="ct-in"><span class="ct-lab">Compare</span><div id="cmpchips"></div><button id="cmpgo" type="button" class="ct-go">Compare</button><button id="cmpclr" type="button" class="ct-clr">Clear all</button></div></div>
 <div id="cmptoast" role="status" aria-live="polite"></div>
 <div id="cmpview" hidden role="dialog" aria-modal="true" aria-labelledby="cmptitle"><div class="cv-bar"><div class="cv-t"><h2 id="cmptitle">Compare outfits</h2><span id="cmpsub" class="muted"></span><button id="cvclose" type="button" class="cv-close" aria-label="Close compare">✕ Close</button></div><div class="cv-btns"><button id="cvfav" type="button">＋ Add favourites</button><button id="cvlink" type="button">Copy link</button><button id="cvclr" type="button">Clear all</button></div></div><div class="cv-scroll" id="cvscroll"><div id="cmpgrid"></div></div></div>
@@ -2283,6 +2306,17 @@ document.querySelectorAll('.vibes button').forEach(b=>b.addEventListener('click'
   window.addEventListener('scroll',()=>{{if(!raf)raf=requestAnimationFrame(current);}},{{passive:true}});
   window.addEventListener('resize',()=>{{fit();current();}});
   fit(); current();
+}})();
+(()=>{{
+  const box=document.getElementById('pinbox'),im=document.getElementById('pbimg'),cap=document.getElementById('pbcap'),ln=document.getElementById('pblink');
+  if(!box) return;
+  const close=()=>{{box.hidden=true;im.removeAttribute('src');}};
+  document.addEventListener('click',ev=>{{
+    const b=ev.target.closest('.pinbtn');
+    if(b){{ev.preventDefault();ev.stopPropagation();im.src=b.dataset.img;cap.textContent=b.dataset.cap||'';ln.href=b.dataset.pin;box.hidden=false;return;}}
+    if(!box.hidden&&(ev.target===box||ev.target.closest('#pbx'))){{ev.stopPropagation();close();}}
+  }},true);
+  document.addEventListener('keydown',ev=>{{if(ev.key==='Escape'&&!box.hidden){{ev.stopPropagation();close();}}}},true);
 }})();
 </script></body></html>'''
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
