@@ -92,8 +92,8 @@
   "brand": "Percival",
   "item": "Garage Harrington (Ford × Percival)",
   "size": "M",
-  "status": "To check",
-  "notes": "Delivered 25 Nov. Bought in M on 15 Nov (Black Friday, €270). Percival says regular fit, true to size: 58 cm armpit to armpit, 68 cm long. Tell me how it fits."
+  "status": "Confirmed",
+  "notes": "Fits, but snug (17 Dec): wear light layers underneath (a tee, a shirt or a thin knit); a hoodie doesn't fit under it. Percival: regular fit, true to size, 58 cm armpit to armpit (116 cm chest), 68 cm long."
  },
  {
   "cat": "Jackets",
@@ -237,7 +237,7 @@
   "item": "Corduroy-detail waxed jacket",
   "size": "M",
   "status": "Confirmed",
-  "notes": "Fits fine (15 Oct)."
+  "notes": "Fits fine (15 Oct), with room for a hoodie underneath (17 Dec). Relaxed fit, 67.6 cm back length in M."
  },
  {
   "cat": "Shoes",
@@ -438,6 +438,14 @@
   "size": "L",
   "status": "Predicted",
   "notes": "126 cm chest, 54 cm shoulder, 65 cm long: the same chest as your black blouson in M. This bomber is cut smaller, so its M would be 6 cm narrower."
+ },
+ {
+  "cat": "Jackets",
+  "brand": "Zara",
+  "item": "Regular fit leather jacket with pockets (washed brown marl, 5388/403)",
+  "size": "M",
+  "status": "Predicted",
+  "notes": "Zara's size tool suggests L, but this cut is already roomy in M: 130 cm chest (65 cm flat), 54.5 cm shoulders, 69.5 cm long, 60.5 cm sleeve. That is 4 cm more chest than your Massimo Dutti blouson M and 14 cm more than the Percival harrington, so a hoodie fits underneath. L is 136 cm chest, 57 cm shoulders and 72 cm long: too wide in the shoulder and longer than any jacket you own. The M sleeve reaches about 2 cm less than the blouson's; the tab cuffs hold it at the wrist. Check at home: if your A&F hoodie is comfortable under the blouson, the M will be too."
  },
  {
   "cat": "Tops & knits",
