@@ -82,5 +82,53 @@
   "image_url": "https://images.blue-tomato.com/is/image/bluetomato/305672800_front.jpg-tMSFbkiBHp-kcPfSvOoA6qjYNnI/Solid+Jeans.jpg",
   "fit_note": "Take W32 L30: a 76 cm inside leg, the same as your A&F 32x30, so no hemming (L32 would be 81 cm). In stock at Blue Tomato on 17 Dec. 99% cotton, 1% elastane, five pockets, loose straight leg, a step slimmer than your Levi's 578. On a model it's the pin's warm stone; the flat photo looks greener, so check it in daylight. No A&F or COS alternative: A&F has no cords and COS only has tapered dark grey and navy (checked 17 Dec). Your cream Paolo cords also work in this outfit.",
   "verified": true
+ },
+ {
+  "role": "jacket_leather_washed",
+  "rank": "primary",
+  "brand": "Zara",
+  "name": "Regular Fit Leather Jacket with Pockets (5388/403)",
+  "colour": "Brown marl (washed, soft grey-brown)",
+  "price_eur": 149,
+  "url": "https://www.zara.com/pt/en/regular-fit-leather-jacket-with-pockets-p05388403.html?v1=584591523",
+  "image_url": "https://static.zara.net/assets/public/1378/426d/bef049a48dfc/0130324901c9/05388403724-e1/05388403724-e1.jpg?w=750",
+  "fit_note": "100% sheep leather with a washed finish, polyester lining. Shirt collar, press-stud placket over the zip, flap pockets at the hips, tab cuffs and elastic at the sides of the hem. Take M: 130 cm chest (65 flat), 54.5 cm across the back and 69.5 cm long, a little roomier than your black Massimo Dutti blouson in M (126 cm chest, 53 cm shoulder). The sleeves end about 2 cm shorter than the blouson's, at the wrist bone, and the tab cuffs hold them there. L would be 136 cm chest and 72 cm long: too big. All sizes in stock on 17 Dec. No A&F or COS alternative: A&F only has faux leather and COS has no leather jacket right now.",
+  "verified": true
+ },
+ {
+  "role": "knit_grey_light",
+  "rank": "primary",
+  "brand": "Zara",
+  "name": "Wool Blend Regular Fit Jumper (3920/025)",
+  "colour": "Grey marl (light heather grey)",
+  "price_eur": 39.95,
+  "url": "https://www.zara.com/pt/en/wool-blend-regular-fit-jumper-p03920025.html?v1=587345371",
+  "image_url": "https://static.zara.net/assets/public/86a2/02c2/851243af9de4/3097de21ebd2/03920025803-e1/03920025803-e1.jpg?w=750",
+  "fit_note": "80% wool, 20% polyamide. The light grey of your pin 08: 74 on a 0–100 lightness scale, against about 70 for the pin's knit and 46 for your YMC. Take M: 59 cm across the chest and 67 cm long, almost your YMC in M (57 × 68); L is 62 × 69. M, L and XL in stock on 17 Dec. A soft marl, a little less fuzzy than the pin.",
+  "verified": true
+ },
+ {
+  "role": "knit_grey_light",
+  "rank": "alt",
+  "brand": "Abercrombie & Fitch",
+  "name": "100% Merino Wool Crew Sweater",
+  "colour": "Gray (light heather)",
+  "price_eur": 75,
+  "url": "https://www.abercrombie.com/shop/eu/p/100-merino-wool-crew-sweater-63830819",
+  "image_url": "https://img.abercrombie.com/is/image/anf/KIC_120-6273-00814-110_prod1?policy=product-large",
+  "fit_note": "100% merino, €60 with myA&F. The same light grey (73 on the lightness scale), but smooth and flat rather than fuzzy, with a navy neck tape. Take M like your other A&F knits; choose Gray on the page.",
+  "verified": true
+ },
+ {
+  "role": "knit_grey_light",
+  "rank": "alt2",
+  "brand": "Drake's",
+  "name": "Light Grey Brushed Shetland Crew Neck Jumper",
+  "colour": "Light grey",
+  "price_eur": null,
+  "url": "https://www.drakes.com/products/light-grey-brushed-shetland-crew-neck-jumper",
+  "image_url": "img/drakes-light-grey-brushed-shetland-crew.jpg",
+  "fit_note": "100% wool, brushed, made in Scotland: the closest texture to the pin (71 on the lightness scale). £225 on drakes.com; the euro price, import duties and XL stock weren't confirmed. Take XL: 58 cm across the chest and 68 cm long, like your YMC in M (Drake's Shetlands run small).",
+  "verified": false
  }
 ]
