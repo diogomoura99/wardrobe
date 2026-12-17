@@ -884,5 +884,50 @@
   "url": "https://www.percivalclo.com/products/fleece-jacket-wool-burgundy",
   "image_url": "https://cdn.shopify.com/s/files/1/1479/8488/files/Fleece_Burgundy_W7A1600.jpg",
   "match": "exact"
+ },
+ "own_af_hoodie_grey": {
+  "brand": "Abercrombie & Fitch",
+  "name": "Heritage Heavyweight Logo Popover Hoodie",
+  "colour": "Heather grey",
+  "size": "M",
+  "url": "https://www.abercrombie.com/shop/eu/p/heritage-heavyweight-logo-popover-hoodie-63915841",
+  "image_url": "https://img.abercrombie.com/is/image/anf/KIC_122-26004-01722-110_prod1?policy=product-large",
+  "match": "exact"
+ },
+ "own_af_crew_black": {
+  "brand": "Abercrombie & Fitch",
+  "name": "Heritage Heavyweight Logo Crew Sweatshirt",
+  "colour": "Black",
+  "size": "M",
+  "url": "https://www.abercrombie.com/shop/eu/p/heritage-heavyweight-logo-crew-sweatshirt-63691320",
+  "image_url": "https://img.abercrombie.com/is/image/anf/KIC_122-6666-01662-900_prod1?policy=product-large",
+  "match": "exact"
+ },
+ "own_cos_polo_ivory": {
+  "brand": "COS",
+  "name": "Brushed-Wool Polo Shirt",
+  "colour": "Ivory",
+  "size": "M",
+  "url": "https://www.cos.com/en-eu/men/menswear/knitwear/jumpers/product/brushed-wool-polo-shirt-ivory-1302327004",
+  "image_url": "https://media.cos.com/assets/001/10/98/1098ca5fc667e3d5f377b3d0373796ef7e300ac7_xxl-1.jpg",
+  "match": "exact"
+ },
+ "own_zara_polo_taupe": {
+  "brand": "Zara",
+  "name": "100% Wool Knit Polo",
+  "colour": "Brown / Taupe (grey-brown)",
+  "size": "L",
+  "url": "https://www.zara.com/pt/en/100-wool-knit-polo-shirt-p04696320.html",
+  "image_url": "https://static.zara.net/assets/public/a358/c10e/dc4348218af4/5af53ebb7bce/04696320737-e1/04696320737-e1.jpg?w=750",
+  "match": "exact"
+ },
+ "own_zara_alpaca_sand": {
+  "brand": "Zara",
+  "name": "Alpaca Blend Regular Fit Jumper",
+  "colour": "Sand (oatmeal)",
+  "size": "M",
+  "url": "https://www.zara.com/pt/en/alpaca-blend-regular-fit-jumper-p02129305.html?v1=576273300",
+  "image_url": "https://static.zara.net/assets/public/39f3/8f8d/af4743019651/ddb20ac10dd7/02129305711-e1/02129305711-e1.jpg?ts=1793872615808&w=750",
+  "match": "exact"
  }
 }

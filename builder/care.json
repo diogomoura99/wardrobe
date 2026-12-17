@@ -429,13 +429,57 @@
   {
    "cat": "Tops & knits",
    "brand": "Abercrombie & Fitch",
-   "item": "Heritage Heavyweight Logo Popover Hoodie (washed blue, dark brown)",
+   "item": "Heritage Heavyweight Logo Popover Hoodie (washed blue, dark brown, heather grey)",
    "fabric": "480 GSM fleece: 84% cotton, 16% polyester; rib 100% cotton",
    "url": "https://www.abercrombie.com/shop/eu/p/heritage-heavyweight-logo-popover-hoodie-63915841",
    "wash": "Machine, cold, inside out, on its own for the first few washes (A&F says wash before wear).",
    "dry": "Label allows tumble dry low, but drying flat or over a rail keeps the length and the washed colour.",
    "iron": "Low, only if needed, never on the embroidered logo.",
    "tips": "Garment-washed colours bleed at first, so keep the blue away from your cream and white pieces. Don't pour detergent straight onto it. No bleach, no dry cleaning."
+  },
+  {
+   "cat": "Tops & knits",
+   "brand": "Abercrombie & Fitch",
+   "item": "Heritage Heavyweight Logo Crew Sweatshirt (black)",
+   "fabric": "480 GSM fleece: 84% cotton, 16% polyester",
+   "url": "https://www.abercrombie.com/shop/eu/p/heritage-heavyweight-logo-crew-sweatshirt-63691320",
+   "wash": "The same Heritage fleece as your hoodies, so the same care: machine, cold, inside out, with darks.",
+   "dry": "Flat or over a rail keeps the length and the deep black; skip the dryer.",
+   "iron": "Low, only if needed, never on the embroidered logo.",
+   "tips": "Black fades with every hot wash: cold water, a detergent for darks, and fewer washes (air it between wears)."
+  },
+  {
+   "cat": "Tops & knits",
+   "brand": "COS",
+   "item": "Brushed-Wool Polo Shirt (ivory)",
+   "fabric": "60% wool, 10% yak, 28% recycled polyamide, 2% elastane",
+   "url": "https://www.cos.com/en-eu/men/menswear/knitwear/jumpers/product/brushed-wool-polo-shirt-ivory-1302327004",
+   "wash": "Dry clean: that's the only care COS lists.",
+   "dry": "Air it flat or over a chair between wears, never in the dryer.",
+   "iron": "Not needed; a little steam from a distance if it creases.",
+   "tips": "Ivory shows marks: spot-clean small stains with cold water instead of a full clean. The brushed yarn pills a little at the cuffs and underarms: use a knit comb. Fold it, don't hang it."
+  },
+  {
+   "cat": "Tops & knits",
+   "brand": "Zara",
+   "item": "100% Wool Knit Polo (grey-brown)",
+   "fabric": "100% wool. Made in China.",
+   "url": "https://www.zara.com/pt/en/100-wool-knit-polo-shirt-p04696320.html",
+   "wash": "Machine, max 30 °C, short spin, inside out (Zara's label). Use the wool programme and a wool detergent. Or dry clean.",
+   "dry": "Flat, on a towel. No dryer.",
+   "iron": "Max 110 °C, only if needed.",
+   "tips": "No bleach. Wool needs few washes: air it overnight between wears."
+  },
+  {
+   "cat": "Tops & knits",
+   "brand": "Zara",
+   "item": "Alpaca Blend Jumper (sand)",
+   "fabric": "75% alpaca, 25% polyamide. Made in Spain.",
+   "url": "https://www.zara.com/pt/en/alpaca-blend-regular-fit-jumper-p02129305.html?v1=576273300",
+   "wash": "Hand wash, max 30 °C (Zara's label), with a wool detergent. Or dry clean.",
+   "dry": "Roll it in a towel, then dry it flat. No dryer.",
+   "iron": "Max 110 °C, only if needed: steam is better.",
+   "tips": "Alpaca sheds a little in the first wears; that stops. Never hang it wet, since alpaca stretches. Use a knit comb for pills."
   },
   {
    "cat": "Trousers",

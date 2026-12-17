@@ -444,31 +444,39 @@
   "brand": "Abercrombie & Fitch",
   "item": "Heritage Heavyweight hoodie (heather grey) and Logo Crew (black)",
   "size": "M",
-  "status": "Predicted",
-  "notes": "The same Heritage block as your blue and brown hoodies, which fit the way you like."
+  "status": "Arriving",
+  "notes": "Ordered 17 Dec, both in M; due 29 Dec. The same Heritage block as your blue and brown hoodies, which fit the way you like."
  },
  {
   "cat": "Tops & knits",
   "brand": "COS",
   "item": "Brushed-wool polo (ivory)",
   "size": "M",
-  "status": "Predicted",
-  "notes": "Relaxed fit, 65 cm back length in M. L would be about 67–68 cm long, past your limit. Your COS knit size depends on the cut: M for relaxed ones like the ladder-stitch, L for the boiled merino."
+  "status": "Arriving",
+  "notes": "Ordered 17 Dec in M; due 24 Dec. Relaxed fit, 65 cm back length in M (L would be about 67–68 cm, past your limit). Try it on when it arrives: if it pulls across the chest, exchange it for L."
  },
  {
   "cat": "Tops & knits",
   "brand": "Zara",
   "item": "100% wool knit polo (brown/taupe)",
   "size": "L",
-  "status": "Predicted",
-  "notes": "L: 58 cm across, 66 cm long. M is 57 cm across, just under your window, so size up."
+  "status": "Arriving",
+  "notes": "Ordered 17 Dec in L; due 23 Dec. L: 58 cm across, 66 cm long. M is 57 cm across, just under your window."
  },
  {
   "cat": "Tops & knits",
   "brand": "Zara",
   "item": "Alpaca blend jumper (sand)",
   "size": "M",
+  "status": "Arriving",
+  "notes": "Ordered 17 Dec in M; due 23 Dec. 60 cm armpit to armpit, 65 cm long, dropped shoulder."
+ },
+ {
+  "cat": "Trousers",
+  "brand": "REELL",
+  "item": "Solid corduroy jeans (dual cord olive grey)",
+  "size": "W32 L30",
   "status": "Predicted",
-  "notes": "60 cm armpit to armpit, 65 cm long, dropped shoulder."
+  "notes": "L30 is a 76 cm inside leg, the same as your A&F 32x30, so no hemming (L32 would be 81 cm, like the Levi's you hem). Waist 32, like your Levi's and A&F. Loose straight leg with 1% elastane."
  }
 ]
