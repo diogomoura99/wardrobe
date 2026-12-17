@@ -929,5 +929,14 @@
   "url": "https://www.zara.com/pt/en/alpaca-blend-regular-fit-jumper-p02129305.html?v1=576273300",
   "image_url": "https://static.zara.net/assets/public/39f3/8f8d/af4743019651/ddb20ac10dd7/02129305711-e1/02129305711-e1.jpg?ts=1793872615808&w=750",
   "match": "exact"
+ },
+ "own_zara_leather_washed": {
+  "brand": "Zara",
+  "name": "Regular fit leather jacket with pockets",
+  "colour": "Brown marl (washed, soft grey-brown)",
+  "size": "M",
+  "url": "https://www.zara.com/pt/en/regular-fit-leather-jacket-with-pockets-p05388403.html?v1=584591523",
+  "image_url": "https://static.zara.net/assets/public/1378/426d/bef049a48dfc/0130324901c9/05388403724-e1/05388403724-e1.jpg?w=750",
+  "match": "exact"
  }
 }

@@ -197,6 +197,17 @@
   },
   {
    "cat": "Jackets",
+   "brand": "Zara",
+   "item": "Regular fit leather jacket with pockets (washed brown marl)",
+   "fabric": "100% sheep leather with a washed finish; lining 100% polyester. Made in Pakistan.",
+   "url": "https://www.zara.com/pt/en/regular-fit-leather-jacket-with-pockets-p05388403.html?v1=584591523",
+   "wash": "Never. Specialist leather cleaning only.",
+   "dry": "If it gets wet, let it dry on a hanger at room temperature, away from radiators and sun.",
+   "iron": "Never.",
+   "tips": "Label: no washing, bleach, ironing, dry cleaning or dryer. The washed finish is meant to look lived-in, so small marks blend in: wipe dust off with a soft dry cloth. Leather conditioner once or twice a year, tested inside a pocket first, since it can darken the washed look. Keep it on a wide hanger, never in plastic."
+  },
+  {
+   "cat": "Jackets",
    "brand": "Massimo Dutti",
    "item": "Double-Breasted Wool-Blend Suit Blazer (anthracite)",
    "fabric": "99% wool, 1% elastane; lining 100% viscose",

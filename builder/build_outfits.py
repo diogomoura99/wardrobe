@@ -54,7 +54,6 @@ ROLE_INFO = {
     "shoe_tokuten_pink": ("Shoes", "Black & pink Onitsuka Tokuten"),
     "shoe_daze_runner": ("Shoes", "Axel Arigato Daze runner"),
     "shoe_diadora_cord": ("Shoes", "Navy corduroy Diadora Equipe"),
-    "jacket_leather_washed": ("Outerwear", "Washed brown leather jacket"),
     "knit_grey_light": ("Knitwear & tops", "Light grey crew jumper"),
 }
 ALIAS = {}
@@ -125,6 +124,7 @@ OWNED = {
     "own_cos_polo_ivory": ("Knitwear & tops", "Your COS ivory brushed-wool polo"),
     "own_zara_polo_taupe": ("Knitwear & tops", "Your Zara grey-brown wool polo"),
     "own_zara_alpaca_sand": ("Knitwear & tops", "Your Zara oatmeal alpaca crew"),
+    "own_zara_leather_washed": ("Outerwear", "Your Zara washed brown leather jacket"),
     "own_af_cream": ("Trousers", "Your cream baggy jeans"),
     "own_lightwash": ("Trousers", "Your light-wash baggy jeans"),
     "own_midwash": ("Trousers", "Your mid-blue baggy jeans"),
@@ -698,19 +698,19 @@ OUTFITS = [
    ["own_polo_harrington", "own_af_hoodie_grey", "own_lightwash", "own_premiata", "cap_ald_yankees", "own_watch"]),
   ("Autumn", "Washed leather & white tee", "New: the Zara washed leather, the simple way: white tee, light jeans",
    "The obvious way to wear the Zara jacket. Its soft grey-brown sits between the bright white tee and the pale denim, and your light-blue Spezials pick up the jeans. The figaro shows at the open neck; sunglasses for daytime.",
-   ["jacket_leather_washed", "own_af_white_tee", "own_lightwash", "own_gazelle", "own_ix_figaro", "own_sunnies_jaconelli"]),
+   ["own_zara_leather_washed", "own_af_white_tee", "own_lightwash", "own_gazelle", "own_ix_figaro", "own_sunnies_jaconelli"]),
   ("Autumn", "Washed leather & cream knit", "New: your pin 05 (saved twice): brown jacket, cream knit, light jeans, burgundy Sambas, navy cap",
    "Your most-saved pin, piece by piece. The Zara's washed brown with flap pockets is very close to the jacket in the pin; your COS cream jumper, light-wash baggy jeans, burgundy Sambas and the navy Yankees cap do the rest.",
-   ["jacket_leather_washed", "own_cos_cream", "own_lightwash", "own_samba_maroon", "cap_ald_yankees", "own_cuban_bracelet"]),
+   ["own_zara_leather_washed", "own_cos_cream", "own_lightwash", "own_samba_maroon", "cap_ald_yankees", "own_cuban_bracelet"]),
   ("Autumn", "Washed leather & black crew", "New: your pin 33's formula, a dark top over cream jeans, with the Zara jacket",
    "Pin 33 puts a puffer over a black sweatshirt and white jeans; for autumn the washed leather takes the puffer's place. The black crew makes the jacket look lighter, the cream jeans and off-white Spezials keep the bottom half bright, and their gum soles pick up the brown. Nothing at the neck.",
-   ["jacket_leather_washed", "own_af_crew_black", "own_af_cream", "own_spezial_cream", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
+   ["own_zara_leather_washed", "own_af_crew_black", "own_af_cream", "own_spezial_cream", "own_sunnies_jaconelli", "own_cuban_bracelet"]),
   ("Autumn", "Light grey, stone & washed leather", "New: your pin 08 in a lighter grey, with the Zara jacket on top",
    "The light grey jumper the pin really has (your YMC is a shade darker), with the washed Zara leather on top: grey, stone and soft brown, all muted. Tuck the jumper loosely at the front so the belt shows; the black Premiatas are the pin's black shoes.",
-   ["jacket_leather_washed", "knit_grey_light", "cord_stone", "shoe_premiata_allblack", "own_morjas_croc_belt", "own_watch", "own_cuban_bracelet"]),
+   ["own_zara_leather_washed", "knit_grey_light", "cord_stone", "shoe_premiata_allblack", "own_morjas_croc_belt", "own_watch", "own_cuban_bracelet"]),
   ("Hoodies", "Washed leather & blue hoodie", "New: the Zara jacket with your washed-blue hood showing",
    "A hood out of a brown leather jacket, like your grey-hoodie pick, but in washed blue: blue and soft brown are a classic pair. Cream jeans keep it light and the burgundy Sambas add the warm accent.",
-   ["jacket_leather_washed", "own_af_hoodie_blue", "own_af_cream", "own_samba_maroon", "own_watch", "own_cuban_bracelet"]),
+   ["own_zara_leather_washed", "own_af_hoodie_blue", "own_af_cream", "own_samba_maroon", "own_watch", "own_cuban_bracelet"]),
 ]
 
 # tie selector: (tie, when, why). The first tie is the one in the outfit; tap another to swap it in.
