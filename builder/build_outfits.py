@@ -771,6 +771,10 @@ OUTFITS = [
   ("Autumn", "Stone cord & dark denim", "New, from your December review: a pale jacket, white tee and dark indigo jeans",
    "Your cream cord jacket over a white tee with dark-rinse jeans and the navy suede Spezials. Pale on top, dark below.",
    ["own_cream_cord_jacket", "own_af_white_tee", "own_af_darkrinse", "own_spezial_navy", "own_ix_figaro", "own_watch"]),
+  # --- his own combination, 26 Dec 2026 ---
+  ("Winter", "Washed leather & brown polo", "New: your own combination, the washed leather over your brown knit polo, with wide khaki and burgundy trainers",
+   "Your own mix, and a warmer version of #{Washed leather & khaki}: the grey-brown wool polo goes on over the white tee, under the washed leather. Everything is one soft brown family, so the tee is what lifts it. Leave the polo's top button open for a line of white at the neck, and tuck the tee into the khaki jeans so it doesn't show at the hem. The burgundy Sambas are the one colour.",
+   ["own_zara_leather_washed", "own_zara_polo_taupe", "own_af_white_tee", "own_beige_jeans", "own_samba_maroon", "own_watch", "own_cuban_bracelet"]),
 ]
 
 # tie selector: (tie, when, why). The first tie is the one in the outfit; tap another to swap it in.
@@ -1391,6 +1395,7 @@ VIBE = {
   "Navy harrington & grey denim": ("Street", "Weekend"),
   "Ford jacket & cream": ("In between", "Weekend / lunch"),
   "Stone cord & dark denim": ("Street", "Weekend"),
+  "Washed leather & brown polo": ("In between", "Everyday / city"),
 }
 
 OWNED_INFO = json.load(open(os.path.join(HERE, "owned.json"))) if os.path.exists(os.path.join(HERE, "owned.json")) else {}
